@@ -1,0 +1,10 @@
+ID	Catégorie			Entrée					Description
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+1	Détournement de chemin d'accès	PATH=/tmp:$PATH (avec /tmp/ls)		Remplace un script légitime par un faux
+2	Découpage des champs		IFS="/" (avec ./bin)			Découpe le chemin /bin/ls pour exécuter ./bin
+3	Préchargement de bibliothèque	LD_PRELOAD=/tmp/libhack.so		Injecte une bibliothèque malveillante qui surcharge des fonctions libc
+4	Injection de commande		file.txt; id				Injecte des métacaractères shell pour exécuter une autre commande
+5	Exécution dans un sous-shell	$(id)					Force l'évaluation d'une sous-commande shell lors du traitement de l'argument
+6	Débordement de tampon		ex. Argument de 10000 caractères	Provoque un dépassement de mémoire tampon pour écraser l'adresse de retour
+7	Attaque par chaine de format	%x%x%x%x%x%s%n				Exploite printf(user_input) pour lire ou écrire en mémoire
+8	Traversée des répertoires	../../../../etc/shadow			Contourne le répertoire de travail pour accéder aux fichiers restreints
