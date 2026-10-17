@@ -1,0 +1,12 @@
+# Corpus d'entrées mémoire dangereuses - Laboratoire 2
+
+ID 	Catégorie 		Entrée 						Description
+-------------------------------------------------------------------------------------------------------------------------------
+1 	Débordement 32-bit 	[NOP] + [Shellcode] + [Ret] 			Écrase l'adresse de retour de stack-L1.
+2 	Taille inconnue (N2) 	[Grand NOP] + [Shellcode] + [Plage] 		Charge unique couvrant la plage 100–200 octets.
+3 	Débordement 64-bit (N3) [NOP] + [Shellcode 64b] + [Adresse] 		Gère l'alignement et les octets nuls 64 bits.
+4 	Contournement Dash 	Shellcode + setuid(0) 				Force l'alignement réel/effectif de l'UID.
+5 	Return-to-libc 		[Padding] + &system + &exit + &"/bin/sh" 	Contourne NX en réutilisant la libc.
+6 	Ret2libc sans exit 	[Padding] + &system + 0x41414141 + &sh		Provoque un crash post-exécution (Segfault).
+7 	Défense Ada		Chaine de 150 octets 'A' 			Lève une exception Constraint_Error sécurisée.
+8 	Exploitation TCP (E9) 	Payload TCP (port 9090) 			Exécute le débordement à distance en conteneur.
