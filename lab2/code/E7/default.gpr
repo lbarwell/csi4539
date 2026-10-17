@@ -1,0 +1,7 @@
+project Default is
+   for Source_Dirs use (".");
+   
+   for Object_Dir use "obj";
+
+   for Main use ("safe_buffer.adb");
+end Default;
