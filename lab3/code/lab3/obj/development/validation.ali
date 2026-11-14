@@ -1,0 +1,60 @@
+V "GNAT Lib v14"
+A -Og
+A -gnatA
+A -ffunction-sections
+A -fdata-sections
+A -g
+A -gnatwa
+A -gnatw.X
+A -gnatVa
+A -gnaty3
+A -gnatya
+A -gnatyA
+A -gnatyB
+A -gnatyb
+A -gnatyc
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyI
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyn
+A -gnatyO
+A -gnatyp
+A -gnatyr
+A -gnatyS
+A -gnatyt
+A -gnatyu
+A -gnatyx
+A -gnatW8
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U validation%b		validation.adb		8a166422 NE OO PK
+
+U validation%s		validation.ads		c90ed0c4 EE NE OO PK
+
+D system.ads		20240801081714 14286b0f system%s
+D validation.ads	20261110170339 c90ed0c4 validation%s
+D validation.adb	20261110170317 4318b4e6 validation%b
+G a e
+G c Z s b [validate_input validation 6 14 none]
+G c Z s s [raw_hardware_check validation 11 13 none]
+X 2 validation.ads
+3K9*Validation 11E13 17l5 17e15 3|1b14 9l5 9t15
+6V14*Validate_Input{boolean} 6>30 8r22 3|4b13 7l8 7t22
+6i30 Value{integer} 8r47 3|4b29 6r14 6r53
+11V13 Raw_Hardware_Check{integer} 11>33 13r22 15b<c,raw_hardware_check>22
+. 3|6s33
+11i33 V{integer} 13r51
+

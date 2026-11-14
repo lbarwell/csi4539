@@ -1,0 +1,29 @@
+Summary of SPARK analysis
+=========================
+
+--------------------------------------------------------------------------------
+SPARK Analysis results        Total        Flow   Provers   Justified   Unproved
+--------------------------------------------------------------------------------
+Data Dependencies                 1           1         .           .          .
+Flow Dependencies                 1           1         .           .          .
+Initialization                    .           .         .           .          .
+Non-Aliasing                      .           .         .           .          .
+Run-time Checks                   .           .         .           .          .
+Assertions                        .           .         .           .          .
+Functional Contracts              .           .         .           .          .
+LSP Verification                  .           .         .           .          .
+Termination                       1           1         .           .          .
+Concurrency                       .           .         .           .          .
+--------------------------------------------------------------------------------
+Total                             3    3 (100%)         .           .          .
+
+
+max steps used for successful proof: 0
+
+Analyzed 2 units
+in unit lab3, 0 subprograms and packages out of 1 analyzed
+  Lab3 at lab3.adb:4 skipped; SPARK_Mode => Off
+in unit validation, 2 subprograms and packages out of 3 analyzed
+  Validation at validation.ads:3 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Validation.Raw_Hardware_Check at validation.ads:11 skipped; body is SPARK_Mode => Off
+  Validation.Validate_Input at validation.ads:6 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)

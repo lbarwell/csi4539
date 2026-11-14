@@ -1,0 +1,44 @@
+{
+  "spark": {
+    " 1": "no"
+  },
+  "skip_flow_proof": [
+  ],
+  "skip_proof": [
+  ],
+  "progress": "PROGRESS_PROOF",
+  "stop_reason": "STOP_REASON_NONE",
+  "flow": [
+  ],
+  "pragma_assume": [
+  ],
+  "proof": [
+  ],
+  "assumptions": [
+  ],
+  "timings": {
+    "global": {
+      "init_why_sections": 2.80899996869266E-03,
+      "globals (advanced)": 3.12100001610816E-03,
+      "flow analysis": 6.60000005154870E-05,
+      "marking": 2.26000003749505E-04,
+      "translation of standard": 5.82099985331297E-03,
+      "properties (advanced)": 5.80000014451798E-05,
+      "globals (basic)": 9.51199978590012E-03
+    },
+    " 1": {
+      "gnat2why.vc_generation": 2.03599990345538E-03
+    }
+  },
+  "entities": {
+    " 1": {
+      "name": "Lab3",
+      "sloc": [
+        {
+          "file": "lab3.adb",
+          "line": 4
+        }
+      ]
+    }
+  }
+}

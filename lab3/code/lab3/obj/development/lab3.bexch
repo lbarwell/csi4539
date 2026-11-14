@@ -1,0 +1,22 @@
+[GENERATED OBJECT FILE]
+b__lab3.o
+[PROJECT FILES]
+/home/seed/lab3/lab3.gpr
+20261110170625 d024c1b3bcd837e3b1f5fe4e04912109
+/home/seed/lab3/config/lab3_config.gpr
+20261110162355 7277fafce046509b4e2912173ddf0c5a
+[BOUND OBJECT FILES]
+/home/seed/lab3/obj/development/validation.o
+/home/seed/lab3/obj/development/lab3.o
+[GENERATED SOURCE FILES]
+b__lab3.ads
+b__lab3.adb
+b__lab3.ali
+[RESULTING OPTIONS]
+-L/home/seed/lab3/obj/development/
+-L/home/seed/lab3/obj/development/
+-L/home/seed/.local/share/alire/toolchains/gnat_native_14.2.1_06bb3def/lib/gcc/x86_64-pc-linux-gnu/14.2.0/adalib/
+-static
+-static-libgcc
+/home/seed/.local/share/alire/toolchains/gnat_native_14.2.1_06bb3def/lib/gcc/x86_64-pc-linux-gnu/14.2.0/adalib/libgnat.a
+-ldl

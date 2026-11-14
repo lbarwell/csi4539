@@ -1,0 +1,112 @@
+{
+  "spark": {
+    " 2": "all",
+    " 1": "all",
+    " 3": "spec"
+  },
+  "skip_flow_proof": [
+  ],
+  "skip_proof": [
+  ],
+  "progress": "PROGRESS_PROOF",
+  "stop_reason": "STOP_REASON_NONE",
+  "flow": [
+    {
+      "file": "validation.ads",
+      "line": 6,
+      "col": 14,
+      "rule": "SUBPROGRAM_TERMINATION",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "validation.ads",
+      "line": 7,
+      "col": 12,
+      "rule": "GLOBAL_WRONG",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "validation.ads",
+      "line": 8,
+      "col": 10,
+      "rule": "DEPENDS_WRONG",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    }
+  ],
+  "pragma_assume": [
+  ],
+  "proof": [
+  ],
+  "assumptions": [
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 3
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 1
+      }
+    }
+  ],
+  "timings": {
+    "global": {
+      "init_why_sections": 7.77999986894429E-04,
+      "globals (advanced)": 1.36999995447695E-04,
+      "flow analysis": 5.63999987207353E-04,
+      "marking": 8.80000006873161E-05,
+      "translation of standard": 2.28799995966256E-03,
+      "properties (advanced)": 1.99999994947575E-05,
+      "globals (basic)": 1.40999996801838E-04
+    },
+    " 1": {
+      "gnat2why.vc_generation": 2.40099988877773E-03
+    },
+    " 3": {
+      "gnat2why.vc_generation": 5.09999990754295E-05
+    }
+  },
+  "entities": {
+    " 1": {
+      "name": "Validation.Validate_Input",
+      "sloc": [
+        {
+          "file": "validation.ads",
+          "line": 6
+        }
+      ]
+    },
+    " 2": {
+      "name": "Validation",
+      "sloc": [
+        {
+          "file": "validation.ads",
+          "line": 3
+        }
+      ]
+    },
+    " 3": {
+      "name": "Validation.Raw_Hardware_Check",
+      "sloc": [
+        {
+          "file": "validation.ads",
+          "line": 11
+        }
+      ]
+    }
+  }
+}
