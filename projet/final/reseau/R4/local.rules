@@ -1,0 +1,2 @@
+alert tcp 10.9.0.0/24 any -> 192.168.60.0/24 23 (msg:"T3 - Tentative de connexion TCP sur le port 23"; flags:S; sid:1000001; rev:1;)
+

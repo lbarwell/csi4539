@@ -1,0 +1,32 @@
+Summary of SPARK analysis
+=========================
+
+--------------------------------------------------------------------------------------------------
+SPARK Analysis results        Total       Flow                      Provers   Justified   Unproved
+--------------------------------------------------------------------------------------------------
+Data Dependencies                 .          .                            .           .          .
+Flow Dependencies                 .          .                            .           .          .
+Initialization                    .          .                            .           .          .
+Non-Aliasing                      .          .                            .           .          .
+Run-time Checks                   .          .                            .           .          .
+Assertions                        .          .                            .           .          .
+Functional Contracts              1          .    1 (CVC5 80%, Trivial 20%)           .          .
+LSP Verification                  .          .                            .           .          .
+Termination                       4          4                            .           .          .
+Concurrency                       .          .                            .           .          .
+--------------------------------------------------------------------------------------------------
+Total                             5    4 (80%)                      1 (20%)           .          .
+
+
+max steps used for successful proof: 2
+
+Analyzed 3 units
+in unit decision_firewall, 5 subprograms and packages out of 5 analyzed
+  Decision_Firewall at decision_firewall.ads:3 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Decision_Firewall.Dans_Sous_Reseau_10_9 at decision_firewall.ads:20 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Decision_Firewall.Dans_Sous_Reseau_192_168_60 at decision_firewall.ads:23 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Decision_Firewall.Est_Autorise at decision_firewall.ads:31 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Decision_Firewall.Port_TCP_Autorise at decision_firewall.ads:26 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+in unit df_proj, 0 subprograms and packages out of 1 analyzed
+  Df_Proj at df_proj.adb:1 skipped; SPARK_Mode => Off
+in unit df_proj_config, 0 subprograms and packages out of 0 analyzed
