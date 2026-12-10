@@ -1,0 +1,67 @@
+V "GNAT Lib v16"
+A -Og
+A -gnatA
+A -ffunction-sections
+A -fdata-sections
+A -g
+A -gnatwa
+A -gnatw.X
+A -gnatVa
+A -gnaty3
+A -gnatya
+A -gnatyA
+A -gnatyB
+A -gnatyb
+A -gnatyc
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyI
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyn
+A -gnatyO
+A -gnatyp
+A -gnatyr
+A -gnatyS
+A -gnatyt
+A -gnatyu
+A -gnatyx
+A -gnatW8
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U validation%b		validation.adb		37503c69 NE OO PK
+
+U validation%s		validation.ads		b4c90d24 EE NE OO PK
+
+D system.ads		20260430083320 898beeee system%s
+D validation.ads	20261209192932 b4c90d24 validation%s
+D validation.adb	20261209192948 8399314d validation%b
+G a e
+G c Z s b [validate_input validation 8 13 none]
+G c Z s b [validate_buffer validation 13 13 none]
+G c Z s s [raw_hardware_check validation 18 13 none]
+X 2 validation.ads
+3K9*Validation 18E13 24l5 24e15 3|1b14 25l5 25t15
+6N4*Max_Buffer_Size 3|11r52 16r55
+8V13*Validate_Input{boolean} 8>29 10r23 11r23 3|4b13 7l8 7t22 22s14
+8i29 Value{integer} 10r48 11r50 3|4b29 6r14 6r53
+13V13*Validate_Buffer{boolean} 13>30 3|9b13 23l8 23t23
+13a30 Buffer{string} 15r18 15r34 15r54 3|9b30 11r10 11r36 15r16 16r33 22r30
+18V13 Raw_Hardware_Check{integer} 18>33 20r23 22b<c,raw_hardware_check>22
+. 3|6s33
+18i33 V{integer} 20r52
+X 3 validation.adb
+15e11 C=15:16{character} 17r28
+

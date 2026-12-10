@@ -1,0 +1,136 @@
+V "GNAT Lib v16"
+A -Og
+A -gnatA
+A -ffunction-sections
+A -fdata-sections
+A -g
+A -gnatwa
+A -gnatw.X
+A -gnatVa
+A -gnaty3
+A -gnatya
+A -gnatyA
+A -gnatyB
+A -gnatyb
+A -gnatyc
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyI
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyn
+A -gnatyO
+A -gnatyp
+A -gnatyr
+A -gnatyS
+A -gnatyt
+A -gnatyu
+A -gnatyx
+A -gnatW8
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RR NO_ALLOCATORS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U moniteur_securite%b	moniteur_securite.adb	03de51b8 NE OO PK
+
+U moniteur_securite%s	moniteur_securite.ads	12f78d78 EE NE OO PK
+W journal_audit%s	journal_audit.adb	journal_audit.ali
+W limite_debit%s	limite_debit.adb	limite_debit.ali
+W politique_acces%s	politique_acces.adb	politique_acces.ali
+W validation%s		validation.adb		validation.ali
+
+D journal_audit.ads	20261209193756 2e8b959a journal_audit%s
+D limite_debit.ads	20261209194414 d64c39d8 limite_debit%s
+D moniteur_securite.ads	20261209195256 580eb219 moniteur_securite%s
+D moniteur_securite.adb	20261209194504 5bd0e3a1 moniteur_securite%b
+D politique_acces.ads	20261209193150 06f79e07 politique_acces%s
+D system.ads		20260430083320 898beeee system%s
+D validation.ads	20261209192932 b4c90d24 validation%s
+G a e
+G c Z s b [traiter_requete moniteur_securite 21 14 none]
+G r c none [traiter_requete moniteur_securite 21 14 none] [validate_input validation 8 13 none]
+G r c none [traiter_requete moniteur_securite 21 14 none] [verifier_et_compter limite_debit 30 14 none]
+G r c none [traiter_requete moniteur_securite 21 14 none] [est_autorise politique_acces 51 13 none]
+G r c none [traiter_requete moniteur_securite 21 14 none] [enregistrer_decision journal_audit 61 14 none]
+X 1 journal_audit.ads
+6K9*Journal_Audit 98e18 3|7w6 9r10 10r10 27r31 32r37 33r46 44r36 50r40 4|12r31
+. 19r19 27r22 39r25 45r28 48r28 54r7
+8N4*Capacite_Max 3|44r50 50r54
+11I9*Taille_File<short_integer> 3|10r24
+12I9*Compteur_Evenements<long_long_integer> 3|9r24 32r51 33r60
+14E9*Motif_Decision 18e32 4|19r33
+15n7*Motif_Autorise{14E9} 4|45r42
+16n7*Motif_Refus_Entree_Invalide{14E9} 4|27r36
+17n7*Motif_Refus_Politique_RBAC{14E9} 4|48r42
+18n7*Motif_Refus_Limite_Debit{14E9} 4|39r39
+39R9*File_Audit 47e14 3|27r45 4|12r45
+43i7*Taille{11I9} 3|44r23 46r31 46r46 50r31
+44i7*Total_Consignes{12I9} 3|32r19 47r31 47r55
+45b7*Debordement_Signale{boolean} 3|51r31
+46i7*Compteur_Rejets{12I9} 3|33r28 52r31 52r55
+61U14*Enregistrer_Decision 4|54s21
+62r7 File{39R9} 4|55r10
+63b7 Autorise{boolean} 4|56r10
+64e7 Motif{14E9} 4|57r10
+65e7 Role{5|6E9} 4|58r10
+66e7 Commande{5|12E9} 4|59r10
+67e7 Option{5|18E9} 4|60r10
+68b7 Insere_OK{boolean} 4|61r10
+X 2 limite_debit.ads
+4K9*Limite_Debit 54e17 3|8w6 11r10 23r31 24r31 26r31 4|8r31 9r31 11r31 30r10
+9I9*ID_Client<short_short_integer> 3|23r44 4|8r44
+10I9*Temps_Secondes<long_long_integer> 3|11r23 24r44 4|9r44
+14i7*Seconde_Active{10I9} 3|35r67
+16b7*Initialise{boolean} 3|34r45
+19A9*Table_Clients(13R9)<9I9> 3|26r44 4|11r44
+30U14*Verifier_Et_Compter 4|30s23
+31a7 Table{19A9} 4|31r13
+32i7 Client{9I9} 4|32r13
+33i7 Maintenant_Sec{10I9} 4|33r13
+34b7 Autorise{boolean} 4|34r13
+X 3 moniteur_securite.ads
+13K9*Moniteur_Securite 54l5 54e22 4|4b14 64l5 64t22
+15E9*Statut_Traitement 19e15 28r31 4|13r31
+16n7*Refus_Entree_Invalide{15E9} 37r28 4|25r22
+17n7*Refus_Limite_Debit{15E9} 4|37r25
+18n7*Refus_Politique_Acces{15E9} 4|47r28
+19n7*Accepte{15E9} 40r28 4|44r28
+21U14*Traiter_Requete 22>7 23>7 24>7 25>7 26=7 27=7 28<7 29<7 4|6b14 62l8
+. 62t23
+22i7 Code_Entree{integer} 38r47 41r44 4|7b7 22r47
+23i7 Client{2|9I9} 34r37 35r59 4|8b7 32r31
+24i7 Maintenant_Sec{2|10I9} 35r32 4|9b7 33r31
+25r7 Req{5|24R9} 42r56 4|10b7 42r55 58r23 59r23 60r23
+26a7 Clients{2|19A9} 34r28 35r50 4|11b7 31m31
+27r7 Audit{1|39R9} 32r13 33r22 44r17 46r25 46r40 47r25 47r49 50r25 51r25
+. 52r25 52r49 4|12b7 55m23
+28e7 Resultat{15E9} 37r17 40r17 4|13b7 25m10 37m13 44m16 47m16
+29b7 Journal_OK{boolean} 45r16 49r20 4|14b7 61m23
+X 4 moniteur_securite.adb
+16b7 Entree_OK{boolean} 22m7 24r14
+17b7 Debit_OK{boolean} 34m31 36r17
+18b7 Autorise{boolean} 26m10 38m13 42m13 43r16 56r23
+19e7 Motif{1|14E9} 27m10 39m13 45m16 48m16 57r23
+X 5 politique_acces.ads
+4K9*Politique_Acces 3|6w6 25r31 42r26 4|10r31 42r25 5|58e20
+24R9*Requete_Controle 3|25r47 4|10r47 5|28e14
+25e7*Role{6E9} 4|58r27
+26e7*Commande{12E9} 4|59r27
+27e7*Option{18E9} 4|60r27
+51V13*Est_Autorise{boolean} 3|42s42 4|42s41
+X 7 validation.ads
+3K9*Validation 3|5w6 38r20 41r17 4|22r20 7|24e15
+8V13*Validate_Input{boolean} 3|38s31 41s28 4|22s31
+

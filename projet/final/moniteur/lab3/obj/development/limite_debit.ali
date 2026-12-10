@@ -1,0 +1,80 @@
+V "GNAT Lib v16"
+A -Og
+A -gnatA
+A -ffunction-sections
+A -fdata-sections
+A -g
+A -gnatwa
+A -gnatw.X
+A -gnatVa
+A -gnaty3
+A -gnatya
+A -gnatyA
+A -gnatyB
+A -gnatyb
+A -gnatyc
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyI
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyn
+A -gnatyO
+A -gnatyp
+A -gnatyr
+A -gnatyS
+A -gnatyt
+A -gnatyu
+A -gnatyx
+A -gnatW8
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_LONG_LONG_INTEGERS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U limite_debit%b	limite_debit.adb	da553bb5 NE OO PK
+
+U limite_debit%s	limite_debit.ads	d64c39d8 EE NE OO PK
+
+D limite_debit.ads	20261209194414 d64c39d8 limite_debit%s
+D limite_debit.adb	20261209194908 0c19026d limite_debit%b
+D system.ads		20260430083320 898beeee system%s
+G a e
+G c Z s b [initialiser limite_debit 21 14 none]
+G c Z s b [verifier_et_compter limite_debit 30 14 none]
+G c Z s s [etat_clientIP limite_debit 13 9 none]
+G c Z s s [Ttable_clientsBIP limite_debit 19 4 none]
+X 1 limite_debit.ads
+4K9*Limite_Debit 54l5 54e17 2|4b14 35l5 35t17
+6N4*Max_Clients 9r33
+7N4*Max_Req_Par_Sec 11r38 46r54 52r56 2|27r43
+9I9*ID_Client<short_short_integer> 19r33 23r35 32r31 2|15r31
+10I9*Temps_Secondes<long_long_integer> 14r24 33r31 2|16r31
+11I9*Compteur_Debit<short_short_integer> 15r24
+13R9*Etat_Client 17e14 19r47
+14i7*Seconde_Active{10I9} 37r63 40r37 43r61 2|8m28 21r50 23m29
+15i7*Requetes_Sec{11I9} 25r43 45r50 46r39 48r41 49r47 52r41 2|9m28 24m29
+. 27r28 28m25 28r56
+16b7*Initialise{boolean} 24r38 36r41 39r28 42r40 2|10m28 20r29 25m29
+19A9*Table_Clients(13R9)<9I9> 21r39 31r31 2|6r39 14r31
+21U14*Initialiser 21<27 2|6b14 11l8 11t19
+21a27 Table{19A9} 24r28 25r33 2|6b27 8m7
+23i30 C{9I9} 24r35 25r40
+30U14*Verifier_Et_Compter 31=7 32>7 33>7 34<7 2|13b14 33l8 33t27
+31a7 Table{19A9} 36r26 37r48 39r13 40r22 42r21 43r42 45r35 46r20 48r26 49r28
+. 52r26 2|14b7 20r14 21r35 23m10 27r13 28m10 28r41
+32i7 Client{9I9} 36r33 37r55 39r20 40r29 42r32 43r53 45r42 46r31 48r33 49r39
+. 52r33 2|15b7 20r21 21r42 23r17 27r20 28r17 28r48
+33i7 Maintenant_Sec{10I9} 37r30 40r54 43r25 2|16b7 21r18 23r47
+34b7 Autorise{boolean} 45r17 47r17 51r21 2|17b7 26m10 29m10 31m10
+

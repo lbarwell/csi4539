@@ -1,0 +1,139 @@
+V "GNAT Lib v16"
+M P W=8
+A -Og
+A -gnatA
+A -ffunction-sections
+A -fdata-sections
+A -g
+A -gnatwa
+A -gnatw.X
+A -gnatVa
+A -gnaty3
+A -gnatya
+A -gnatyA
+A -gnatyB
+A -gnatyb
+A -gnatyc
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyI
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyn
+A -gnatyO
+A -gnatyp
+A -gnatyr
+A -gnatyS
+A -gnatyt
+A -gnatyu
+A -gnatyx
+A -gnatW8
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_IO
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U lab3%b		lab3.adb		081a24c0 NE OO SU
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W journal_audit%s	journal_audit.adb	journal_audit.ali
+W limite_debit%s	limite_debit.adb	limite_debit.ali
+W moniteur_securite%s	moniteur_securite.adb	moniteur_securite.ali
+W politique_acces%s	politique_acces.adb	politique_acces.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-except.ads		20260430083320 8699d7ff ada.exceptions%s
+D a-ioexce.ads		20260430083320 40018c65 ada.io_exceptions%s
+D a-stream.ads		20260430083320 cb01a8f8 ada.streams%s
+D a-string.ads		20260430083320 90ac6797 ada.strings%s
+D a-sttebu.ads		20260430083320 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20260430083320 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260430083320 2dbf449c ada.tags%s
+D a-textio.ads		20260430083320 34ef47de ada.text_io%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-cstrea.ads		20260430083320 ffd01b9d interfaces.c_streams%s
+D journal_audit.ads	20261209193756 2e8b959a journal_audit%s
+D lab3.adb		20261209194602 9acbe342 lab3%b
+D limite_debit.ads	20261209194414 d64c39d8 limite_debit%s
+D moniteur_securite.ads	20261209195256 580eb219 moniteur_securite%s
+D politique_acces.ads	20261209193150 06f79e07 politique_acces%s
+D system.ads		20260430083320 898beeee system%s
+D s-crtl.ads		20260430083320 823b6536 system.crtl%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260430083320 dc5161d4 system.file_control_block%s
+D s-imagei.ads		20260430083320 11a376a2 system.image_i%s
+D s-imgint.ads		20260430083320 86836590 system.img_int%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-putima.ads		20260430083320 1b989439 system.put_images%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260430083320 5d88fdea system.soft_links%s
+D s-stache.ads		20260430083320 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-traent.ads		20260430083320 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260430083320 d9032363 system.wch_con%s
+D validation.ads	20261209192932 b4c90d24 validation%s
+G a e
+G c Z b b [lab3 standard 10 11 none]
+G r c none [lab3 standard 10 11 none] [initialiser journal_audit 49 14 none]
+G r c none [lab3 standard 10 11 none] [initialiser limite_debit 21 14 none]
+G r c none [lab3 standard 10 11 none] [traiter_requete moniteur_securite 21 14 none]
+X 1 ada.ads
+18K9*Ada 22e8 14|3r6 37r10
+X 9 a-textio.ads
+58K13*Text_IO 785e16 14|3w10 37r14
+565U14*Put_Line 14|37s22
+X 13 journal_audit.ads
+6K9*Journal_Audit 98e18 14|5w6 11r17 17r4
+39R9*File_Audit 47e14 14|11r31
+49U14*Initialiser 14|17s18
+X 14 lab3.adb
+10U11*Lab3 10b11 41l5 41t9
+11r4 Audit{13|39R9} 17m31 32m28 32r28
+12a4 Clients{15|19A9} 18m30 31m28 31r28
+13r4 Req{17|24R9} 20m4 30r28
+14e4 Statut{16|15E9} 33m28 36r10
+15b4 Journal_OK{boolean} 34m28
+25i8 I{integer} 38r40
+X 15 limite_debit.ads
+4K9*Limite_Debit 14|6w6 12r17 18r4 15|54e17
+9I9*ID_Client<short_short_integer>
+10I9*Temps_Secondes<long_long_integer>
+19A9*Table_Clients(13R9)<9I9> 14|12r30
+21U14*Initialiser 14|18s17
+X 16 moniteur_securite.ads
+13K9*Moniteur_Securite 14|7w6 8r10 14r17 26r7 36r19 16|54e22
+15E9*Statut_Traitement 14|8r28 14r35 16|19e15
+17n7*Refus_Limite_Debit{15E9} 14|36r37
+21U14*Traiter_Requete 14|26s25
+22i7 Code_Entree{integer} 14|27r10
+23i7 Client{15|9I9} 14|28r10
+24i7 Maintenant_Sec{15|10I9} 14|29r10
+25r7 Req{17|24R9} 14|30r10
+26a7 Clients{15|19A9} 14|31r10
+27r7 Audit{13|39R9} 14|32r10
+28e7 Resultat{15E9} 14|33r10
+29b7 Journal_OK{boolean} 14|34r10
+X 17 politique_acces.ads
+4K9*Politique_Acces 14|4w6 13r17 20r24 21r24 22r24 17|58e20
+10n7*Role_Operateur{6E9} 14|20r40
+14n7*Cmd_Lire_Etat{12E9} 14|21r40
+20n7*Opt_Lecture_Seule{18E9} 14|22r40
+24R9*Requete_Controle 14|13r33 17|28e14
+25e7*Role{6E9} 14|20m12
+26e7*Commande{12E9} 14|21m12
+27e7*Option{18E9} 14|22m12
+
