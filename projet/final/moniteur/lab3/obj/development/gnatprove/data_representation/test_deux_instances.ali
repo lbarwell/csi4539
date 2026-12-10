@@ -1,0 +1,138 @@
+V "GNAT Lib v14"
+M P W=8
+A -Og
+A -gnatA
+A -ffunction-sections
+A -fdata-sections
+A -g
+A -gnatwa
+A -gnatw.X
+A -gnatVa
+A -gnaty3
+A -gnatya
+A -gnatyA
+A -gnatyB
+A -gnatyb
+A -gnatyc
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyI
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyn
+A -gnatyO
+A -gnatyp
+A -gnatyr
+A -gnatyS
+A -gnatyt
+A -gnatyu
+A -gnatyx
+A -gnatW8
+A -gnatR2js
+A -gnatws
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_ENUMERATION_MAPS
+RV NO_IO
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U test_deux_instances%b	test_deux_instances.adb	2bcfad46 NE OO SU
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W composant_m6%s	composant_m6.adb	composant_m6.ali
+W limite_debit%s	limite_debit.adb	limite_debit.ali
+W politique_acces%s	politique_acces.adb	politique_acces.ali
+
+D ada.ads		20240507065138 76789da1 ada%s
+D a-except.ads		20240507065138 e7970cd9 ada.exceptions%s
+D a-ioexce.ads		20240507065138 40018c65 ada.io_exceptions%s
+D a-stream.ads		20240507065138 119b8fb3 ada.streams%s
+D a-string.ads		20240507065138 90ac6797 ada.strings%s
+D a-sttebu.ads		20240507065138 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240507065138 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240507065138 9eaa38c6 ada.tags%s
+D a-textio.ads		20240507065138 34ef47de ada.text_io%s
+D a-unccon.ads		20240507065138 0e9b276f ada.unchecked_conversion%s
+D composant_m6.ads	20261209220946 ac878231 composant_m6%s
+D interfac.ads		20240507065138 9111f9c1 interfaces%s
+D i-cstrea.ads		20240507065138 ffd01b9d interfaces.c_streams%s
+D journal_audit.ads	20261209193756 2e8b959a journal_audit%s
+D limite_debit.ads	20261209194414 d64c39d8 limite_debit%s
+D politique_acces.ads	20261209193150 06f79e07 politique_acces%s
+D system.ads		20240507065138 e4f8b086 system%s
+D s-crtl.ads		20240507065138 beb39b9e system.crtl%s
+D s-exctab.ads		20240507065138 91bef6ef system.exception_table%s
+D s-ficobl.ads		20240507065138 dc5161d4 system.file_control_block%s
+D s-parame.ads		20240507065138 3597fc11 system.parameters%s
+D s-putima.ads		20240507065138 17291fe4 system.put_images%s
+D s-secsta.ads		20240507065138 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240507065138 df77073e system.soft_links%s
+D s-stache.ads		20240507065138 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20240507065138 1c9580f6 system.standard_library%s
+D s-stoele.ads		20240507065138 ccded4e8 system.storage_elements%s
+D s-traent.ads		20240507065138 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240507065138 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20240507065138 d9032363 system.wch_con%s
+D test_deux_instances.adb  20261209220816 631ccf76 test_deux_instances%b
+D validation.ads	20261209192932 b4c90d24 validation%s
+G a e
+G c Z b b [test_deux_instances standard 9 11 none]
+G r s contexte_moniteur [test_deux_instances standard 9 11 none] [contexte_moniteurIP composant_m6 72 9 none]
+G r c none [test_deux_instances standard 9 11 none] [initialiser composant_m6 26 14 none]
+G r c none [test_deux_instances standard 9 11 none] [traiter composant_m6 44 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 31|3r6 46r4 47r4
+X 9 a-textio.ads
+58K13*Text_IO 785e16 31|3w10 46r8 47r8
+565U14*Put_Line 31|46s16 47s16
+X 11 composant_m6.ads
+14K9*Composant_M6 98e17 31|6w6 7r10 10r19 12r19 15r4 16r4 27r4 37r4
+16E9*Statut_Decision 20e15 31|7r23 12r32
+23R9*Contexte_Moniteur 76e14 31|10r32
+26U14*Initialiser 31|15s17 16s17
+44U14*Traiter 31|27s17 37s17
+45r7 Ctx{23R9} 31|28r7 38r7
+46i7 Code_Entree{integer} 31|29r7 39r7
+47i7 Client{15|9I9} 31|30r7 40r7
+48i7 Maintenant_Sec{15|10I9} 31|31r7 41r7
+49r7 Req{16|24R9} 31|32r7 42r7
+50e7 Resultat{16E9} 31|33r7 43r7
+51b7 Journal_OK{boolean} 31|34r7 44r7
+X 15 limite_debit.ads
+4K9*Limite_Debit 54e17 31|5w6
+9I9*ID_Client<short_short_integer>
+10I9*Temps_Secondes<long_long_integer>
+X 16 politique_acces.ads
+4K9*Politique_Acces 58e20 31|4w6 11r19 18r26 19r26 20r26 22r26 23r26 24r26
+8n7*Role_Invite{6E9} 31|22r42
+10n7*Role_Operateur{6E9} 31|18r42
+14n7*Cmd_Lire_Etat{12E9} 31|19r42
+16n7*Cmd_Redemarrer_Service{12E9} 31|23r42
+20n7*Opt_Lecture_Seule{18E9} 31|20r42
+22n7*Opt_Securise{18E9} 31|24r42
+24R9*Requete_Controle 28e14 31|11r35
+25e7*Role{6E9} 31|18m14 22m14
+26e7*Commande{12E9} 31|19m14 23m14
+27e7*Option{18E9} 31|20m14 24m14
+X 31 test_deux_instances.adb
+9U11*Test_Deux_Instances 9b11 48l5 48t24
+10r4 Ctx_A{11|23R9} 15m30 28m25 28r25
+10r11 Ctx_B{11|23R9} 16m30 38m25 38r25
+11r4 Req_A{16|24R9} 18m4 32r25
+11r11 Req_B{16|24R9} 22m4 42r25
+12e4 Res_A{11|16E9} 33m25 46r51
+12e11 Res_B{11|16E9} 43m25 47r51
+13b4 Log_A{boolean} 34m25
+13b11 Log_B{boolean} 44m25
+

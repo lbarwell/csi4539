@@ -1,0 +1,57 @@
+[
+{
+  "name": "Test_Deux_Instances.Ctx_A",
+  "location": "test_deux_instances.adb:10:4",
+  "Size": 41280,
+  "Alignment": 8
+}
+,
+{
+  "name": "Test_Deux_Instances.Ctx_B",
+  "location": "test_deux_instances.adb:10:11",
+  "Size": 41280,
+  "Alignment": 8
+}
+,
+{
+  "name": "Test_Deux_Instances.Req_A",
+  "location": "test_deux_instances.adb:11:4",
+  "Size": 24,
+  "Alignment": 4
+}
+,
+{
+  "name": "Test_Deux_Instances.Req_B",
+  "location": "test_deux_instances.adb:11:11",
+  "Size": 24,
+  "Alignment": 4
+}
+,
+{
+  "name": "Test_Deux_Instances.Res_A",
+  "location": "test_deux_instances.adb:12:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Test_Deux_Instances.Res_B",
+  "location": "test_deux_instances.adb:12:11",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Test_Deux_Instances.Log_A",
+  "location": "test_deux_instances.adb:13:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Test_Deux_Instances.Log_B",
+  "location": "test_deux_instances.adb:13:11",
+  "Size": 8,
+  "Alignment": 1
+}
+]

@@ -1,0 +1,36 @@
+[
+{
+  "name": "Lab3.Audit",
+  "location": "lab3.adb:11:4",
+  "Size": 33024,
+  "Alignment": 8
+}
+,
+{
+  "name": "Lab3.Clients",
+  "location": "lab3.adb:12:4",
+  "Size": 8192,
+  "Alignment": 8
+}
+,
+{
+  "name": "Lab3.Req",
+  "location": "lab3.adb:13:4",
+  "Size": 24,
+  "Alignment": 4
+}
+,
+{
+  "name": "Lab3.Statut",
+  "location": "lab3.adb:14:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Lab3.Journal_Ok",
+  "location": "lab3.adb:15:4",
+  "Size": 8,
+  "Alignment": 1
+}
+]

@@ -1,0 +1,29 @@
+[
+{
+  "name": "Moniteur_Securite.Traiter_Requete.Entree_Ok",
+  "location": "moniteur_securite.adb:16:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Moniteur_Securite.Traiter_Requete.Debit_Ok",
+  "location": "moniteur_securite.adb:17:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Moniteur_Securite.Traiter_Requete.Autorise",
+  "location": "moniteur_securite.adb:18:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Moniteur_Securite.Traiter_Requete.Motif",
+  "location": "moniteur_securite.adb:19:7",
+  "Size": 8,
+  "Alignment": 1
+}
+]

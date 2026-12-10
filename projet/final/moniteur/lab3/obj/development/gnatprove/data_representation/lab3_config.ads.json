@@ -1,0 +1,51 @@
+[
+{
+  "name": "Lab3_Config.Crate_Version",
+  "location": "lab3_config.ads:8:4",
+  "Size": 72,
+  "Alignment": 8
+}
+,
+{
+  "name": "Lab3_Config.Crate_Name",
+  "location": "lab3_config.ads:9:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Lab3_Config.Alire_Host_Os",
+  "location": "lab3_config.ads:11:4",
+  "Size": 40,
+  "Alignment": 8
+}
+,
+{
+  "name": "Lab3_Config.Alire_Host_Arch",
+  "location": "lab3_config.ads:13:4",
+  "Size": 48,
+  "Alignment": 8
+}
+,
+{
+  "name": "Lab3_Config.Alire_Host_Distro",
+  "location": "lab3_config.ads:15:4",
+  "Size": 48,
+  "Alignment": 8
+}
+,
+{
+  "name": "Lab3_Config.Build_Profile_Kind",
+  "location": "lab3_config.ads:17:9",
+  "Object_Size": 8,
+  "Value_Size": 2,
+  "Alignment": 1
+}
+,
+{
+  "name": "Lab3_Config.Build_Profile",
+  "location": "lab3_config.ads:18:4",
+  "Size": 8,
+  "Alignment": 1
+}
+]

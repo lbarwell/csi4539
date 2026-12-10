@@ -1,0 +1,4 @@
+limite_debit.adb:15:24: (style) "in" should be omitted [-gnatyI]
+limite_debit.adb:16:24: (style) "in" should be omitted [-gnatyI]
+limite_debit.ads:32:24: (style) "in" should be omitted [-gnatyI]
+limite_debit.ads:33:24: (style) "in" should be omitted [-gnatyI]

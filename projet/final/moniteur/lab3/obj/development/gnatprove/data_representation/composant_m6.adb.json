@@ -1,0 +1,22 @@
+[
+{
+  "name": "Composant_M6.Traiter.Debit_Ok",
+  "location": "composant_m6.adb:30:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Composant_M6.Traiter.Autorise",
+  "location": "composant_m6.adb:31:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Composant_M6.Traiter.Motif",
+  "location": "composant_m6.adb:32:7",
+  "Size": 8,
+  "Alignment": 1
+}
+]

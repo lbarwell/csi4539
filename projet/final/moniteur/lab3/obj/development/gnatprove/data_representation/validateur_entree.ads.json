@@ -1,0 +1,60 @@
+[
+{
+  "name": "Validateur_Entree.Octet_Brut",
+  "location": "validateur_entree.ads:8:9",
+  "Object_Size": 16,
+  "Value_Size": 8,
+  "Alignment": 2
+}
+,
+{
+  "name": "Validateur_Entree.Index_Octet",
+  "location": "validateur_entree.ads:9:9",
+  "Object_Size": 16,
+  "Value_Size": 9,
+  "Alignment": 2
+}
+,
+{
+  "name": "Validateur_Entree.Longueur_Octet",
+  "location": "validateur_entree.ads:10:9",
+  "Object_Size": 16,
+  "Value_Size": 9,
+  "Alignment": 2
+}
+,
+{
+  "name": "Validateur_Entree.Tampon_Requete",
+  "location": "validateur_entree.ads:12:9",
+  "Size": 4096,
+  "Alignment": 2,
+  "Component_Size": 16
+}
+,
+{
+  "name": "Validateur_Entree.Requete_Brute",
+  "location": "validateur_entree.ads:14:9",
+  "Size": 4160,
+  "Alignment": 4,
+  "record": [
+    {
+      "name": "Donnees",
+      "Position":   0,
+      "First_Bit": 0,
+      "Size": 4096
+    },
+    {
+      "name": "Longueur",
+      "Position": 512,
+      "First_Bit": 0,
+      "Size": 16
+    },
+    {
+      "name": "Code_Controle",
+      "Position": 516,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+]

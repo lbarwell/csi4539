@@ -1,0 +1,61 @@
+[
+{
+  "name": "Limite_Debit.Id_Client",
+  "location": "limite_debit.ads:9:9",
+  "Object_Size": 8,
+  "Value_Size": 7,
+  "Alignment": 1
+}
+,
+{
+  "name": "Limite_Debit.Temps_Secondes",
+  "location": "limite_debit.ads:10:9",
+  "Object_Size": 64,
+  "Value_Size": 63,
+  "Alignment": 8
+}
+,
+{
+  "name": "Limite_Debit.Compteur_Debit",
+  "location": "limite_debit.ads:11:9",
+  "Object_Size": 8,
+  "Value_Size": 4,
+  "Alignment": 1
+}
+,
+{
+  "name": "Limite_Debit.Etat_Client",
+  "location": "limite_debit.ads:13:9",
+  "Object_Size": 128,
+  "Value_Size": 80,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Seconde_Active",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Requetes_Sec",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Initialise",
+      "Position": 9,
+      "First_Bit": 0,
+      "Size": 8
+    }
+  ]
+}
+,
+{
+  "name": "Limite_Debit.Table_Clients",
+  "location": "limite_debit.ads:19:9",
+  "Size": 8192,
+  "Alignment": 8,
+  "Component_Size": 128
+}
+]

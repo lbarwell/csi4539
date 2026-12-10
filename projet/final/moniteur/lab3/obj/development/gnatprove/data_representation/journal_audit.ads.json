@@ -1,0 +1,144 @@
+[
+{
+  "name": "Journal_Audit.Index_Circulaire",
+  "location": "journal_audit.ads:10:9",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Journal_Audit.Taille_File",
+  "location": "journal_audit.ads:11:9",
+  "Object_Size": 16,
+  "Value_Size": 9,
+  "Alignment": 2
+}
+,
+{
+  "name": "Journal_Audit.Compteur_Evenements",
+  "location": "journal_audit.ads:12:9",
+  "Object_Size": 64,
+  "Value_Size": 63,
+  "Alignment": 8
+}
+,
+{
+  "name": "Journal_Audit.Motif_Decision",
+  "location": "journal_audit.ads:14:9",
+  "Object_Size": 8,
+  "Value_Size": 2,
+  "Alignment": 1
+}
+,
+{
+  "name": "Journal_Audit.Entree_Audit",
+  "location": "journal_audit.ads:20:9",
+  "Object_Size": 128,
+  "Value_Size": 104,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Numero_Seq",
+      "Position":  0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Autorise",
+      "Position":  8,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Motif",
+      "Position":  9,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Role",
+      "Position": 10,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Commande",
+      "Position": 11,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Option",
+      "Position": 12,
+      "First_Bit": 0,
+      "Size": 8
+    }
+  ]
+}
+,
+{
+  "name": "Journal_Audit.Entree_Vide",
+  "location": "journal_audit.ads:29:4",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Journal_Audit.Tableau_Audit",
+  "location": "journal_audit.ads:37:9",
+  "Size": 32768,
+  "Alignment": 8,
+  "Component_Size": 128
+}
+,
+{
+  "name": "Journal_Audit.File_Audit",
+  "location": "journal_audit.ads:39:9",
+  "Size": 33024,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Tampon",
+      "Position":    0,
+      "First_Bit": 0,
+      "Size": 32768
+    },
+    {
+      "name": "Tete",
+      "Position": 4096,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Queue",
+      "Position": 4097,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Taille",
+      "Position": 4098,
+      "First_Bit": 0,
+      "Size": 16
+    },
+    {
+      "name": "Total_Consignes",
+      "Position": 4104,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Debordement_Signale",
+      "Position": 4112,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Compteur_Rejets",
+      "Position": 4120,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+]

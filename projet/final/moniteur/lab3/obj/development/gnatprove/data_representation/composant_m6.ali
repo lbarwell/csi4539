@@ -1,0 +1,171 @@
+V "GNAT Lib v14"
+A -Og
+A -gnatA
+A -ffunction-sections
+A -fdata-sections
+A -g
+A -gnatwa
+A -gnatw.X
+A -gnatVa
+A -gnaty3
+A -gnatya
+A -gnatyA
+A -gnatyB
+A -gnatyb
+A -gnatyc
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyI
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyn
+A -gnatyO
+A -gnatyp
+A -gnatyr
+A -gnatyS
+A -gnatyt
+A -gnatyu
+A -gnatyx
+A -gnatW8
+A -gnatR2js
+A -gnatws
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U composant_m6%b	composant_m6.adb	9545089d NE OO PK
+
+U composant_m6%s	composant_m6.ads	e67ebd50 EE NE OO PK
+W journal_audit%s	journal_audit.adb	journal_audit.ali
+W limite_debit%s	limite_debit.adb	limite_debit.ali
+W politique_acces%s	politique_acces.adb	politique_acces.ali
+W validation%s		validation.adb		validation.ali
+
+D composant_m6.ads	20261209220946 ac878231 composant_m6%s
+D composant_m6.adb	20261209221002 39c28aac composant_m6%b
+D journal_audit.ads	20261209193756 2e8b959a journal_audit%s
+D limite_debit.ads	20261209194414 d64c39d8 limite_debit%s
+D politique_acces.ads	20261209193150 06f79e07 politique_acces%s
+D system.ads		20240507065138 e4f8b086 system%s
+D validation.ads	20261209192932 b4c90d24 validation%s
+G a e
+G c Z s b [initialiser composant_m6 26 14 none]
+G c Z s s [est_initialise composant_m6 32 13 none]
+G c Z s s [taille_audit composant_m6 35 13 none]
+G c Z s s [debordement_audit composant_m6 39 13 none]
+G c Z s b [traiter composant_m6 44 14 none]
+G c Z s s [peut_journaliser composant_m6 59 13 none]
+G c Z s s [horodatage_valide composant_m6 63 13 none]
+G c Z s s [contexte_moniteurIP composant_m6 72 9 none]
+G r c none [initialiser composant_m6 26 14 none] [initialiser limite_debit 21 14 none]
+G r c none [initialiser composant_m6 26 14 none] [initialiser journal_audit 49 14 none]
+G r c none [traiter composant_m6 44 14 none] [validate_input validation 8 13 none]
+G r c none [traiter composant_m6 44 14 none] [verifier_et_compter limite_debit 30 14 none]
+G r c none [traiter composant_m6 44 14 none] [est_autorise politique_acces 51 13 none]
+G r c none [traiter composant_m6 44 14 none] [enregistrer_decision journal_audit 61 14 none]
+X 1 composant_m6.ads
+14K9*Composant_M6 72E9 98l5 98e17 2|4b14 71l5 71t17
+16E9*Statut_Decision 20e15 50r31 2|27r31
+17n7*Refus_Entree_Invalide{16E9} 2|35r22
+18n7*Refus_Limite_Debit{16E9} 2|46r25
+19n7*Refus_Politique_RBAC{16E9} 2|55r28
+20n7*Accepte{16E9} 2|52r28
+23R9*Contexte_Moniteur 26r37 32r35 35r33 39r38 45r31 59r37 64r24 72c9 76e14
+. 78r35 81r33 84r38 87r37 92r24 2|14r37 22r31
+26U14*Initialiser 26<27 2|14b14 19l8 19t19
+26r27 Ctx{23R9} 28r37 29r44 30r53 2|14b27 16m7 17m33 17r33 18m34 18r34
+32V13*Est_Initialise{boolean} 28s21 32>29 37s21 41s21 53s21 56s21 61s21 68s21
+. 78b13
+32r29 Ctx{23R9} 79r7
+35V13*Taille_Audit{3|11I9} 29s30 35>27 81b13
+35r27 Ctx{23R9} 37r37 82r7
+39V13*Debordement_Audit{boolean} 30s34 39>32 84b13
+39r32 Ctx{23R9} 41r37 85r7
+44U14*Traiter 45=7 46>7 47>7 48>7 49>7 50<7 51<7 2|21b14 69l8 69t15
+45r7 Ctx{23R9} 53r37 54r48 55r49 56r37 2|22b7 40m31 40r31 62m23 62r23
+46i7 Code_Entree{integer} 2|23b7 34r41
+47i7 Client{4|9I9} 55r54 2|24b7 41r31
+48i7 Maintenant_Sec{4|10I9} 55r62 2|25b7 42r31
+49r7 Req{5|24R9} 2|26b7 50r53 65r23 66r23 67r23
+50e7 Resultat{16E9} 2|27b7 35m10 46m13 52m16 55m16
+51b7 Journal_OK{boolean} 2|28b7 68m23
+59V13*Peut_Journaliser{boolean} 54s30 59>31 87b13
+59r31 Ctx{23R9} 61r37 88r7 89r16
+63V13*Horodatage_Valide{boolean} 55s30 64>7 65>7 66>7 91b13
+64r7 Ctx{23R9} 68r37 95r12 96r34
+65i7 Client{4|9I9} 95r25 96r47
+66i7 Maintenant_Sec{4|10I9} 96r16
+73b7*Initialise{boolean} 79r11 2|16m11
+74a7*Clients{4|19A9} 95r16 96r38 2|17m37 40m35
+75r7*Audit{3|39R9} 82r11 85r11 88r11 89r20 2|18m38 62m27
+X 2 composant_m6.adb
+8V13 Politique_Raffinee_1er_Dec{boolean} 9>7 50s25
+9r7 Req{5|24R9} 10r37 11r21 12r30
+30b7 Debit_OK{boolean} 43m31 45r17
+31b7 Autorise{boolean} 36m10 47m13 50m13 51r16 63r23
+32e7 Motif{3|14E9} 37m10 48m13 53m16 56m16 64r23
+X 3 journal_audit.ads
+6K9*Journal_Audit 1|6w6 8r10 9r10 35r59 75r20 81r59 88r35 89r44 2|18r7 32r18
+. 37r22 48r25 53r28 56r28 61r7 3|98e18
+11I9*Taille_File<short_integer> 1|9r24 35r73 81r73
+12I9*Compteur_Evenements<long_long_integer> 1|8r24 88r49 89r58
+14E9*Motif_Decision 2|32r32 3|18e32
+15n7*Motif_Autorise{14E9} 2|53r42
+16n7*Motif_Refus_Entree_Invalide{14E9} 2|37r36
+17n7*Motif_Refus_Politique_RBAC{14E9} 2|56r42
+18n7*Motif_Refus_Limite_Debit{14E9} 2|48r39
+39R9*File_Audit 1|75r34 3|47e14
+43i7*Taille{11I9} 1|82r17
+44i7*Total_Consignes{12I9} 1|88r17
+45b7*Debordement_Signale{boolean} 1|85r17
+46i7*Compteur_Rejets{12I9} 1|89r26
+49U14*Initialiser 2|18s21
+61U14*Enregistrer_Decision 2|61s21
+62r7 File{39R9} 2|62r10
+63b7 Autorise{boolean} 2|63r10
+64e7 Motif{14E9} 2|64r10
+65e7 Role{5|6E9} 2|65r10
+66e7 Commande{5|12E9} 2|66r10
+67e7 Option{5|18E9} 2|67r10
+68b7 Insere_OK{boolean} 2|68r10
+X 4 limite_debit.ads
+4K9*Limite_Debit 1|7w6 10r10 47r31 48r31 65r24 66r24 74r20 93r24 94r24 2|17r7
+. 24r31 25r31 39r10 4|54e17
+9I9*ID_Client<short_short_integer> 1|47r44 65r37 93r37 2|24r44
+10I9*Temps_Secondes<long_long_integer> 1|10r23 48r44 66r37 94r37 2|25r44
+14i7*Seconde_Active{10I9} 1|96r55
+16b7*Initialise{boolean} 1|95r33
+19A9*Table_Clients(13R9)<9I9> 1|74r33
+21U14*Initialiser 2|17s20
+30U14*Verifier_Et_Compter 2|39s23
+31a7 Table{19A9} 2|40r13
+32i7 Client{9I9} 2|41r13
+33i7 Maintenant_Sec{10I9} 2|42r13
+34b7 Autorise{boolean} 2|43r13
+X 5 politique_acces.ads
+4K9*Politique_Acces 1|5w6 11r10 12r10 49r31 2|9r13 10r7 11r36 12r44 26r31
+. 5|58e20
+12E9*Commande_Type 1|11r26 5|16e30
+16n7*Cmd_Redemarrer_Service{12E9} 2|11r52
+18E9*Option_Type 1|12r26 5|22e20
+22n7*Opt_Securise{18E9} 2|12r60
+24R9*Requete_Controle 1|49r47 2|9r29 26r47 5|28e14
+25e7*Role{6E9} 2|65r27
+26e7*Commande{12E9} 2|11r25 66r27
+27e7*Option{18E9} 2|12r34 67r27
+51V13*Est_Autorise{boolean} 2|10s23
+X 7 validation.ads
+3K9*Validation 1|4w6 2|34r14 7|24e15
+8V13*Validate_Input{boolean} 2|34s25
+

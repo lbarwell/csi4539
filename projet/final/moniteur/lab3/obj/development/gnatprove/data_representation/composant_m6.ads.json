@@ -1,0 +1,36 @@
+[
+{
+  "name": "Composant_M6.Statut_Decision",
+  "location": "composant_m6.ads:16:9",
+  "Object_Size": 8,
+  "Value_Size": 2,
+  "Alignment": 1
+}
+,
+{
+  "name": "Composant_M6.Contexte_Moniteur",
+  "location": "composant_m6.ads:72:9",
+  "Size": 41280,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Initialise",
+      "Position":    0,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Clients",
+      "Position":    8,
+      "First_Bit": 0,
+      "Size": 8192
+    },
+    {
+      "name": "Audit",
+      "Position": 1032,
+      "First_Bit": 0,
+      "Size": 33024
+    }
+  ]
+}
+]
