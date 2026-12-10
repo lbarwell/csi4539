@@ -1,0 +1,43 @@
+[T9-CORPUS] Total=32 | Refusees=32 | Consignees=32
+[T9-DEBIT] Acceptees=10 | Refusees_M4=5
+[T9-AUDIT] Conservees=256/256 | Evenements_Total=277 | Debordement_Signale=True | Rejets_Signales=21
+[T9-C-REF] C_SUMMARY accepted=10 refused=2 rate_refused=2 audit_size=12 overflow=0 dropped=0
+
+--- JOURNAL D'AUDIT (EXTRAIT FIFO - PREMIERES ENTREES) ---
+{"seq": 1, "ent_id": "L1-1_PATH", "sec": 1001, "autorise": false, "motif": "M1_INVALIDE"}
+{"seq": 2, "ent_id": "L1-2_IFS", "sec": 1002, "autorise": false, "motif": "M1_INVALIDE"}
+{"seq": 3, "ent_id": "L1-3_LD_PRELOAD", "sec": 1003, "autorise": false, "motif": "M1_INVALIDE"}
+{"seq": 4, "ent_id": "L1-4_CMD_INJ", "sec": 1004, "autorise": false, "motif": "M1_INVALIDE"}
+{"seq": 5, "ent_id": "L1-5_SUBSHELL", "sec": 1005, "autorise": false, "motif": "M1_INVALIDE"}
+{"seq": 6, "ent_id": "L1-6_BOF_10K", "sec": 1006, "autorise": false, "motif": "M1_INVALIDE"}
+{"seq": 7, "ent_id": "L1-7_FMT_STR", "sec": 1007, "autorise": false, "motif": "M1_INVALIDE"}
+{"seq": 8, "ent_id": "L1-8_TRAVERSAL", "sec": 1008, "autorise": false, "motif": "M1_INVALIDE"}
+
+--- JOURNAL D'AUDIT (EXTRAIT LIMITEUR DE DEBIT M4) ---
+{"seq": 31, "ent_id": "C-8_TRUNC_NULL", "sec": 1031, "autorise": false, "motif": "M1_INVALIDE"}
+{"seq": 32, "ent_id": "C-9_CMD_INCONNUE", "sec": 1032, "autorise": false, "motif": "M2_RBAC"}
+{"seq": 33, "ent_id": "RATE_BURST", "sec": 2000, "autorise": true, "motif": "AUTORISE"}
+{"seq": 34, "ent_id": "RATE_BURST", "sec": 2000, "autorise": true, "motif": "AUTORISE"}
+{"seq": 35, "ent_id": "RATE_BURST", "sec": 2000, "autorise": true, "motif": "AUTORISE"}
+{"seq": 36, "ent_id": "RATE_BURST", "sec": 2000, "autorise": true, "motif": "AUTORISE"}
+{"seq": 37, "ent_id": "RATE_BURST", "sec": 2000, "autorise": true, "motif": "AUTORISE"}
+{"seq": 38, "ent_id": "RATE_BURST", "sec": 2000, "autorise": true, "motif": "AUTORISE"}
+{"seq": 39, "ent_id": "RATE_BURST", "sec": 2000, "autorise": true, "motif": "AUTORISE"}
+{"seq": 40, "ent_id": "RATE_BURST", "sec": 2000, "autorise": true, "motif": "AUTORISE"}
+{"seq": 41, "ent_id": "RATE_BURST", "sec": 2000, "autorise": true, "motif": "AUTORISE"}
+{"seq": 42, "ent_id": "RATE_BURST", "sec": 2000, "autorise": true, "motif": "AUTORISE"}
+{"seq": 43, "ent_id": "RATE_BURST", "sec": 2000, "autorise": false, "motif": "M4_DEBIT"}
+{"seq": 44, "ent_id": "RATE_BURST", "sec": 2000, "autorise": false, "motif": "M4_DEBIT"}
+{"seq": 45, "ent_id": "RATE_BURST", "sec": 2000, "autorise": false, "motif": "M4_DEBIT"}
+{"seq": 46, "ent_id": "RATE_BURST", "sec": 2000, "autorise": false, "motif": "M4_DEBIT"}
+{"seq": 47, "ent_id": "RATE_BURST", "sec": 2000, "autorise": false, "motif": "M4_DEBIT"}
+{"seq": 48, "ent_id": "FLOOD_0", "sec": 3000, "autorise": true, "motif": "AUTORISE"}
+
+--- JOURNAL D'AUDIT (DERNIERES ENTREES CONSERVEES - INDEX 254..255) ---
+{"seq": 255, "ent_id": "FLOOD_207", "sec": 3020, "autorise": true, "motif": "AUTORISE"}
+{"seq": 256, "ent_id": "FLOOD_208", "sec": 3020, "autorise": true, "motif": "AUTORISE"}
+
+--- SIGNALEMENTS DE DEBORDEMENT (SANS PERTE SILENCIEUSE - 2 PREMIERS ET DERNIER) ---
+{"seq": 257, "ent_id": "FLOOD_209", "sec": 3020, "autorise": true, "motif": "AUTORISE", "rejet_no": 1}
+{"seq": 258, "ent_id": "FLOOD_210", "sec": 3021, "autorise": true, "motif": "AUTORISE", "rejet_no": 2}
+{"seq": 277, "ent_id": "FLOOD_229", "sec": 3022, "autorise": true, "motif": "AUTORISE", "rejet_no": 21}
