@@ -1,0 +1,138 @@
+V "GNAT Lib v14"
+A -x
+A ada
+A -gnatA
+A -Og
+A -ffunction-sections
+A -fdata-sections
+A -g
+A -g
+A -gnatwa
+A -gnatw.X
+A -gnatVa
+A -gnaty3
+A -gnatya
+A -gnatyA
+A -gnatyB
+A -gnatyb
+A -gnatyc
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyI
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyn
+A -gnatyO
+A -gnatyp
+A -gnatyr
+A -gnatyS
+A -gnatyt
+A -gnatyu
+A -gnatyx
+A -gnatW8
+A -gnatc
+P GP
+
+RN
+RV NO_LONG_LONG_INTEGERS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U journal_audit%b	journal_audit.adb	7573059f OO PK
+
+U journal_audit%s	journal_audit.ads	287c0b9d OO PK
+W politique_acces%s	politique_acces.adb	politique_acces.ali
+
+D journal_audit.ads	20261209193756 2e8b959a journal_audit%s
+D journal_audit.adb	20261209193814 5bf89005 journal_audit%b
+D politique_acces.ads	20261209193150 06f79e07 politique_acces%s
+D system.ads		20240507065138 e4f8b086 system%s
+G a Z
+X 1 journal_audit.ads
+6K9*Journal_Audit 98l5 98e18 2|4b14 70l5 70t18
+8N4*Capacite_Max 10r33 11r35 72r43 80r47 2|29r24
+10M9*Index_Circulaire 37r33 41r29 42r29
+11I9*Taille_File<short_integer> 43r29
+12I9*Compteur_Evenements<long_long_integer> 21r20 44r29 46r29 70r44 71r53
+14E9*Motif_Decision 18e32 23r20 64r27 2|21r27
+15n7*Motif_Autorise{14E9}
+16n7*Motif_Refus_Entree_Invalide{14E9}
+17n7*Motif_Refus_Politique_RBAC{14E9} 32r21
+18n7*Motif_Refus_Limite_Debit{14E9}
+20R9*Entree_Audit 27e14 29r27 37r54 87r26 2|27r18 54r27
+21i7*Numero_Seq{12I9} 30m7 2|39m10
+22b7*Autorise{boolean} 31m7 2|40m10
+23e7*Motif{14E9} 32m7 2|41m10
+24e7*Role{3|6E9} 33m7 2|42m10
+25e7*Commande{3|12E9} 34m7 2|43m10
+26e7*Option{3|18E9} 35m7 2|44m10
+29r4*Entree_Vide{20R9} 96r42 2|9r44 59r24
+37A9*Tableau_Audit(20R9)<10M9> 40r29
+39R9*File_Audit 47e14 49r38 62r27 86r26 2|6r38 19r27 53r27
+40a7*Tampon{37A9} 2|9m10 46m12 64r26
+41m7*Tete{10M9} 52r35 2|10m10 64r39 65m12 65r26
+42m7*Queue{10M9} 53r35 2|11m10 46r25 47m12 47r40
+43i7*Taille{11I9} 51r26 72r30 74r38 74r52 80r38 90r30 92r38 92r52 95r38 2|12m10
+. 29r15 48m12 48r40 58r15 66m12 66r27
+44i7*Total_Consignes{12I9} 70r26 75r38 75r61 2|13m10 36m12 36r36 39r29
+45b7*Debordement_Signale{boolean} 54r39 76r38 76r65 81r38 2|14m10 30m15
+46i7*Compteur_Rejets{12I9} 55r35 71r35 77r38 77r61 82r38 82r61 2|15m10 31m15
+. 31r43
+49U14*Initialiser 49<27 2|6b14 16l8 16t19
+49r27 File{39R9} 51r21 52r30 53r30 54r34 55r30 2|6b27 8m7
+61U14*Enregistrer_Decision 62=7 63>7 64>7 65>7 66>7 67>7 68<7 2|18b14 50l8
+. 50t28
+62r7 File{39R9} 70r21 71r30 72r25 74r33 74r47 75r33 75r56 76r33 76r60 77r33
+. 77r56 80r33 81r33 82r33 82r56 2|19b7 29r10 30m10 31m10 31r38 36m7 36r31
+. 39r24 46m7 46r20 47m7 47r35 48m7 48r35
+63b7 Autorise{boolean} 2|20b7 40r24
+64e7 Motif{14E9} 2|21b7 41r24
+65e7 Role{3|6E9} 2|22b7 42r24
+66e7 Commande{3|12E9} 2|23b7 43r24
+67e7 Option{3|18E9} 2|24b7 44r24
+68b7 Insere_OK{boolean} 73r24 79r28 2|25b7 32m10 49m7
+85U14*Depiler 86=7 87<7 88<7 2|52b14 68l8 68t15
+86r7 File{39R9} 90r25 92r33 92r47 95r33 2|53b7 58r10 64r21 64r34 65m7 65r21
+. 66m7 66r22
+87r7 Entree{20R9} 96r33 2|54b7 59m10 64m7
+88b7 Extrait_OK{boolean} 91r24 94r28 2|55b7 60m10 67m7
+X 2 journal_audit.adb
+27r7 Nouvelle{1|20R9} 38m7 46r35
+X 3 politique_acces.ads
+4K9*Politique_Acces 1|4w6 24r20 25r20 26r20 33r21 34r21 35r21 65r27 66r27
+. 67r27 2|22r27 23r27 24r27 3|58e20
+6E9*Role_Utilisateur 1|24r36 65r43 2|22r43 3|10e22
+7n7*Role_Inconnu{6E9} 1|33r37
+12E9*Commande_Type 1|25r36 66r43 2|23r43 3|16e30
+13n7*Cmd_Inconnue{12E9} 1|34r37
+18E9*Option_Type 1|26r36 67r43 2|24r43 3|22e20
+19n7*Opt_Aucune{18E9} 1|35r37
+
+QQ SPARKVERSION 0.0w
+GG EK_DIRECT_CALLS journal_audit__initialiser 0
+GG EK_PROOF_DEPENDENCIES journal_audit__initialiser 0
+GG EK_GLOBALS journal_audit__initialiser local FALSE E_PROCEDURE FALSE ORIGIN_FLOW 1 journal_audit proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 FALSE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS journal_audit__enregistrer_decision 0
+GG EK_PROOF_DEPENDENCIES journal_audit__enregistrer_decision 0
+GG EK_GLOBALS journal_audit__enregistrer_decision local FALSE E_PROCEDURE FALSE ORIGIN_FLOW 1 journal_audit proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 FALSE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS journal_audit__depiler 0
+GG EK_PROOF_DEPENDENCIES journal_audit__depiler 0
+GG EK_GLOBALS journal_audit__depiler local FALSE E_PROCEDURE FALSE ORIGIN_FLOW 1 journal_audit proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 FALSE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS journal_audit 0
+GG EK_PROOF_DEPENDENCIES journal_audit 0
+GG EK_GLOBALS journal_audit local FALSE E_PACKAGE TRUE ORIGIN_FLOW 0 proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 initializes 0 refined_initializes 0 calls_proof 0 calls 0 calls_conditional 0 local_packages 0 local_var 0 TRUE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_FLOW_SCOPE journal_audit__depiler FALSE FALSE FALSE FALSE TRUE journal_audit VISIBLE_PART
+GG EK_FLOW_SCOPE politique_acces__dans_liste_blanche FALSE FALSE FALSE FALSE TRUE politique_acces VISIBLE_PART
+GG EK_FLOW_SCOPE journal_audit TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_FLOW_SCOPE politique_acces TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_FLOW_SCOPE journal_audit__enregistrer_decision FALSE FALSE FALSE FALSE TRUE journal_audit VISIBLE_PART
+GG EK_FLOW_SCOPE politique_acces__est_autorise FALSE FALSE FALSE FALSE TRUE politique_acces VISIBLE_PART
+GG EK_FLOW_SCOPE journal_audit__initialiser FALSE FALSE FALSE FALSE TRUE journal_audit VISIBLE_PART
+GG EK_FLOW_SCOPE politique_acces__role_autorise_action FALSE FALSE FALSE FALSE TRUE politique_acces VISIBLE_PART
+GG EK_END_MARKER
