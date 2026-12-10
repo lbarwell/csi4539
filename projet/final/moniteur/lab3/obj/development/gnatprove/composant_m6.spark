@@ -1,0 +1,1221 @@
+{
+  "spark": {
+    " 9": "all",
+    " 10": "all",
+    " 4": "all",
+    " 5": "all",
+    " 1": "all",
+    " 8": "all",
+    " 3": "all",
+    " 6": "all",
+    " 2": "all",
+    " 7": "all"
+  },
+  "skip_flow_proof": [
+  ],
+  "skip_proof": [
+  ],
+  "progress": "PROGRESS_PROOF",
+  "stop_reason": "STOP_REASON_NONE",
+  "flow": [
+    {
+      "file": "composant_m6.ads",
+      "line": 39,
+      "col": 13,
+      "rule": "SUBPROGRAM_TERMINATION",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 40,
+      "col": 11,
+      "rule": "GLOBAL_WRONG",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.adb",
+      "line": 30,
+      "col": 7,
+      "rule": "UNINITIALIZED",
+      "severity": "info",
+      "entity": 2,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.adb",
+      "line": 31,
+      "col": 7,
+      "rule": "UNINITIALIZED",
+      "severity": "info",
+      "entity": 2,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.adb",
+      "line": 32,
+      "col": 7,
+      "rule": "UNINITIALIZED",
+      "severity": "info",
+      "entity": 2,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 50,
+      "col": 7,
+      "rule": "UNINITIALIZED",
+      "severity": "info",
+      "entity": 2,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 51,
+      "col": 7,
+      "rule": "UNINITIALIZED",
+      "severity": "info",
+      "entity": 2,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 52,
+      "col": 11,
+      "rule": "GLOBAL_WRONG",
+      "severity": "info",
+      "entity": 2,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 59,
+      "col": 13,
+      "rule": "SUBPROGRAM_TERMINATION",
+      "severity": "info",
+      "entity": 3,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 60,
+      "col": 11,
+      "rule": "GLOBAL_WRONG",
+      "severity": "info",
+      "entity": 3,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 32,
+      "col": 13,
+      "rule": "SUBPROGRAM_TERMINATION",
+      "severity": "info",
+      "entity": 4,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 33,
+      "col": 11,
+      "rule": "GLOBAL_WRONG",
+      "severity": "info",
+      "entity": 4,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 35,
+      "col": 13,
+      "rule": "SUBPROGRAM_TERMINATION",
+      "severity": "info",
+      "entity": 5,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 36,
+      "col": 11,
+      "rule": "GLOBAL_WRONG",
+      "severity": "info",
+      "entity": 5,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 63,
+      "col": 13,
+      "rule": "SUBPROGRAM_TERMINATION",
+      "severity": "info",
+      "entity": 6,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 67,
+      "col": 11,
+      "rule": "GLOBAL_WRONG",
+      "severity": "info",
+      "entity": 6,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.adb",
+      "line": 8,
+      "col": 13,
+      "rule": "SUBPROGRAM_TERMINATION",
+      "severity": "info",
+      "entity": 7,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 26,
+      "col": 27,
+      "rule": "UNINITIALIZED",
+      "severity": "info",
+      "entity": 8,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 27,
+      "col": 11,
+      "rule": "GLOBAL_WRONG",
+      "severity": "info",
+      "entity": 8,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    }
+  ],
+  "pragma_assume": [
+  ],
+  "proof": [
+    {
+      "file": "composant_m6.ads",
+      "line": 29,
+      "col": 30,
+      "rule": "VC_PRECONDITION",
+      "severity": "info",
+      "entity": 8,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "composant_m6.ads",
+      "check_line": 29,
+      "check_col": 30,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 1,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 30,
+      "col": 34,
+      "rule": "VC_PRECONDITION",
+      "severity": "info",
+      "entity": 8,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "composant_m6.ads",
+      "check_line": 30,
+      "check_col": 34,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 1,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 28,
+      "col": 21,
+      "rule": "VC_POSTCONDITION",
+      "severity": "info",
+      "entity": 8,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "composant_m6.ads",
+      "check_line": 28,
+      "check_col": 21,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 3,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    },
+    {
+      "file": "composant_m6.adb",
+      "line": 39,
+      "col": 22,
+      "rule": "VC_PRECONDITION",
+      "severity": "info",
+      "entity": 2,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "composant_m6.adb",
+      "check_line": 39,
+      "check_col": 22,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 1,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    },
+    {
+      "file": "composant_m6.adb",
+      "line": 61,
+      "col": 20,
+      "rule": "VC_PRECONDITION",
+      "severity": "info",
+      "entity": 2,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "composant_m6.adb",
+      "check_line": 61,
+      "check_col": 20,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 2,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 54,
+      "col": 30,
+      "rule": "VC_PRECONDITION",
+      "severity": "info",
+      "entity": 2,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "composant_m6.ads",
+      "check_line": 54,
+      "check_col": 30,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 1,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 55,
+      "col": 30,
+      "rule": "VC_PRECONDITION",
+      "severity": "info",
+      "entity": 2,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "composant_m6.ads",
+      "check_line": 55,
+      "check_col": 30,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 1,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    },
+    {
+      "file": "composant_m6.ads",
+      "line": 56,
+      "col": 21,
+      "rule": "VC_POSTCONDITION",
+      "severity": "info",
+      "entity": 2,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "composant_m6.ads",
+      "check_line": 56,
+      "check_col": 21,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 1,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 1
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 4
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 1
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 11
+        },
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 12
+        },
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 13
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 6
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 7
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 11
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 12
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 13
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 6
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 7
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 11
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 12
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 13
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_POST",
+        "arg": 2
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 6
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 7
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 11
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 12
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 13
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 2
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 11
+        },
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 12
+        },
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 13
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 6
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 7
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 11
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 12
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 13
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 6
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 7
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 11
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 12
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 13
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 2
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 14
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 7
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 14
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 14
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 14
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 7
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 3
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 4
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 3
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 5
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 4
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 5
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 15
+        },
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 16
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 1
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 5
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 15
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 16
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 1
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 5
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 15
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 16
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_POST",
+        "arg": 8
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 1
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 5
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 15
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 16
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 8
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 15
+        },
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 16
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 1
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 5
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 15
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 16
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 1
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 5
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 15
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 16
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 8
+      }
+    },
+    {
+      "assumptions": [
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 4
+      }
+    },
+    {
+      "assumptions": [
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 4
+      }
+    },
+    {
+      "assumptions": [
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 9
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 6
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 4
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 6
+      }
+    },
+    {
+      "assumptions": [
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 10
+      }
+    }
+  ],
+  "timings": {
+    "global": {
+      "init_why_sections": 7.23698991350830E-04,
+      "globals (advanced)": 1.87120004557073E-03,
+      "flow analysis": 1.64870005100965E-02,
+      "marking": 1.90619996283203E-03,
+      "translation of standard": 3.19710094481707E-03,
+      "properties (advanced)": 1.48599996464327E-04,
+      "globals (basic)": 1.50709995068610E-03
+    },
+    " 4": {
+      "gnat2why.vc_generation": 1.38803999871016E-02
+    },
+    " 6": {
+      "gnat2why.vc_generation": 4.74400003440678E-04
+    },
+    " 1": {
+      "gnat2why.vc_generation": 3.14100005198270E-04
+    },
+    " 3": {
+      "gnat2why.vc_generation": 7.05695971846581E-02
+    },
+    " 8": {
+      "gnat2why.vc_generation": 9.54199989791960E-04,
+      "gnatwhy3.run_vcs": 0.00000000000000E+00,
+      "gnatwhy3.register_vcs": 0.00000000000000E+00,
+      "gnatwhy3.schedule_vcs": 0.00000000000000E+00,
+      "gnatwhy3.save_session": 0.00000000000000E+00,
+      "gnatwhy3.init": 4.53125000000000E-01
+    },
+    " 7": {
+      "gnat2why.vc_generation": 1.05715401470661E-01
+    },
+    " 5": {
+      "gnat2why.vc_generation": 3.24499997077510E-04
+    },
+    " 2": {
+      "gnat2why.vc_generation": 1.47709995508194E-03,
+      "gnatwhy3.run_vcs": 0.00000000000000E+00,
+      "gnatwhy3.register_vcs": 0.00000000000000E+00,
+      "gnatwhy3.schedule_vcs": 0.00000000000000E+00,
+      "gnatwhy3.save_session": 0.00000000000000E+00,
+      "gnatwhy3.init": 5.31250000000000E-01
+    }
+  },
+  "entities": {
+    " 1": {
+      "name": "Composant_M6.Debordement_Audit",
+      "sloc": [
+        {
+          "file": "composant_m6.ads",
+          "line": 39
+        }
+      ]
+    },
+    " 2": {
+      "name": "Composant_M6.Traiter",
+      "sloc": [
+        {
+          "file": "composant_m6.ads",
+          "line": 44
+        }
+      ]
+    },
+    " 3": {
+      "name": "Composant_M6.Peut_Journaliser",
+      "sloc": [
+        {
+          "file": "composant_m6.ads",
+          "line": 59
+        }
+      ]
+    },
+    " 4": {
+      "name": "Composant_M6.Est_Initialise",
+      "sloc": [
+        {
+          "file": "composant_m6.ads",
+          "line": 32
+        }
+      ]
+    },
+    " 5": {
+      "name": "Composant_M6.Taille_Audit",
+      "sloc": [
+        {
+          "file": "composant_m6.ads",
+          "line": 35
+        }
+      ]
+    },
+    " 6": {
+      "name": "Composant_M6.Horodatage_Valide",
+      "sloc": [
+        {
+          "file": "composant_m6.ads",
+          "line": 63
+        }
+      ]
+    },
+    " 7": {
+      "name": "Composant_M6.Politique_Raffinee_1er_Dec",
+      "sloc": [
+        {
+          "file": "composant_m6.adb",
+          "line": 8
+        }
+      ]
+    },
+    " 8": {
+      "name": "Composant_M6.Initialiser",
+      "sloc": [
+        {
+          "file": "composant_m6.ads",
+          "line": 26
+        }
+      ]
+    },
+    " 9": {
+      "name": "Composant_M6",
+      "sloc": [
+        {
+          "file": "composant_m6.ads",
+          "line": 14
+        }
+      ]
+    },
+    " 10": {
+      "name": "Composant_M6.Contexte_Moniteur",
+      "sloc": [
+        {
+          "file": "composant_m6.ads",
+          "line": 72
+        }
+      ]
+    },
+    " 11": {
+      "name": "Journal_Audit.Enregistrer_Decision",
+      "sloc": [
+        {
+          "file": "journal_audit.ads",
+          "line": 61
+        }
+      ]
+    },
+    " 12": {
+      "name": "Limite_Debit.Verifier_Et_Compter",
+      "sloc": [
+        {
+          "file": "limite_debit.ads",
+          "line": 30
+        }
+      ]
+    },
+    " 13": {
+      "name": "Validation.Validate_Input",
+      "sloc": [
+        {
+          "file": "validation.ads",
+          "line": 8
+        }
+      ]
+    },
+    " 14": {
+      "name": "Politique_Acces.Est_Autorise",
+      "sloc": [
+        {
+          "file": "politique_acces.ads",
+          "line": 51
+        }
+      ]
+    },
+    " 15": {
+      "name": "Journal_Audit.Initialiser",
+      "sloc": [
+        {
+          "file": "journal_audit.ads",
+          "line": 49
+        }
+      ]
+    },
+    " 16": {
+      "name": "Limite_Debit.Initialiser",
+      "sloc": [
+        {
+          "file": "limite_debit.ads",
+          "line": 21
+        }
+      ]
+    }
+  }
+}

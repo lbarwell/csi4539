@@ -1,0 +1,304 @@
+{
+  "spark": {
+    " 4": "all",
+    " 3": "all",
+    " 2": "all",
+    " 1": "all"
+  },
+  "skip_flow_proof": [
+  ],
+  "skip_proof": [
+  ],
+  "progress": "PROGRESS_PROOF",
+  "stop_reason": "STOP_REASON_NONE",
+  "flow": [
+    {
+      "file": "politique_acces.ads",
+      "line": 51,
+      "col": 13,
+      "rule": "SUBPROGRAM_TERMINATION",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "politique_acces.ads",
+      "line": 52,
+      "col": 11,
+      "rule": "GLOBAL_WRONG",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "politique_acces.ads",
+      "line": 39,
+      "col": 13,
+      "rule": "SUBPROGRAM_TERMINATION",
+      "severity": "info",
+      "entity": 2,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "politique_acces.ads",
+      "line": 31,
+      "col": 13,
+      "rule": "SUBPROGRAM_TERMINATION",
+      "severity": "info",
+      "entity": 3,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    }
+  ],
+  "pragma_assume": [
+  ],
+  "proof": [
+    {
+      "file": "politique_acces.ads",
+      "line": 54,
+      "col": 13,
+      "rule": "VC_POSTCONDITION",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "Trivial": {
+              "result": "Valid",
+              "steps": 2,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "politique_acces.ads",
+      "check_line": 54,
+      "check_col": 13,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 2,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        },
+        "Trivial": {
+          "count": 1,
+          "max_steps": 2,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "assumptions": [
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 4
+      }
+    },
+    {
+      "assumptions": [
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 3
+      }
+    },
+    {
+      "assumptions": [
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 3
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 2
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 2
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_POST",
+        "arg": 1
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 2
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 1
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 2
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 2
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 1
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 3
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 2
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 3
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 2
+      }
+    }
+  ],
+  "timings": {
+    "global": {
+      "init_why_sections": 6.76500028930604E-04,
+      "globals (advanced)": 5.30700024683028E-04,
+      "flow analysis": 2.93969991616905E-03,
+      "marking": 7.82900024205446E-04,
+      "translation of standard": 3.54310008697212E-03,
+      "properties (advanced)": 6.10999995842576E-05,
+      "globals (basic)": 4.84101008623838E-04
+    },
+    " 1": {
+      "gnat2why.vc_generation": 5.31699974089861E-04,
+      "gnatwhy3.run_vcs": 0.00000000000000E+00,
+      "gnatwhy3.register_vcs": 0.00000000000000E+00,
+      "gnatwhy3.schedule_vcs": 0.00000000000000E+00,
+      "gnatwhy3.save_session": 0.00000000000000E+00,
+      "gnatwhy3.init": 3.12500000000000E-01
+    },
+    " 3": {
+      "gnat2why.vc_generation": 2.15260009281337E-03
+    },
+    " 2": {
+      "gnat2why.vc_generation": 1.62199998158030E-04
+    }
+  },
+  "entities": {
+    " 1": {
+      "name": "Politique_Acces.Est_Autorise",
+      "sloc": [
+        {
+          "file": "politique_acces.ads",
+          "line": 51
+        }
+      ]
+    },
+    " 2": {
+      "name": "Politique_Acces.Role_Autorise_Action",
+      "sloc": [
+        {
+          "file": "politique_acces.ads",
+          "line": 39
+        }
+      ]
+    },
+    " 3": {
+      "name": "Politique_Acces.Dans_Liste_Blanche",
+      "sloc": [
+        {
+          "file": "politique_acces.ads",
+          "line": 31
+        }
+      ]
+    },
+    " 4": {
+      "name": "Politique_Acces",
+      "sloc": [
+        {
+          "file": "politique_acces.ads",
+          "line": 4
+        }
+      ]
+    }
+  }
+}

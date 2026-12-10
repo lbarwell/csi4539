@@ -1,0 +1,635 @@
+{
+  "spark": {
+    " 2": "all",
+    " 1": "all"
+  },
+  "skip_flow_proof": [
+  ],
+  "skip_proof": [
+  ],
+  "progress": "PROGRESS_PROOF",
+  "stop_reason": "STOP_REASON_NONE",
+  "flow": [
+    {
+      "file": "moniteur_securite.ads",
+      "line": 28,
+      "col": 7,
+      "rule": "UNINITIALIZED",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "moniteur_securite.ads",
+      "line": 29,
+      "col": 7,
+      "rule": "UNINITIALIZED",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "moniteur_securite.adb",
+      "line": 16,
+      "col": 7,
+      "rule": "UNINITIALIZED",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "moniteur_securite.adb",
+      "line": 17,
+      "col": 7,
+      "rule": "UNINITIALIZED",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "moniteur_securite.adb",
+      "line": 18,
+      "col": 7,
+      "rule": "UNINITIALIZED",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "moniteur_securite.adb",
+      "line": 19,
+      "col": 7,
+      "rule": "UNINITIALIZED",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    },
+    {
+      "file": "moniteur_securite.ads",
+      "line": 30,
+      "col": 11,
+      "rule": "GLOBAL_WRONG",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": {
+      },
+      "how_proved": "flow"
+    }
+  ],
+  "pragma_assume": [
+  ],
+  "proof": [
+    {
+      "file": "moniteur_securite.adb",
+      "line": 30,
+      "col": 22,
+      "rule": "VC_PRECONDITION",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "moniteur_securite.adb",
+      "check_line": 30,
+      "check_col": 22,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 1,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    },
+    {
+      "file": "moniteur_securite.adb",
+      "line": 54,
+      "col": 20,
+      "rule": "VC_PRECONDITION",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "moniteur_securite.adb",
+      "check_line": 54,
+      "check_col": 20,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 2,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    },
+    {
+      "file": "moniteur_securite.ads",
+      "line": 47,
+      "col": 75,
+      "rule": "VC_OVERFLOW_CHECK",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "moniteur_securite.ads",
+      "check_line": 47,
+      "check_col": 75,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 2,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    },
+    {
+      "file": "moniteur_securite.ads",
+      "line": 52,
+      "col": 75,
+      "rule": "VC_OVERFLOW_CHECK",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "moniteur_securite.ads",
+      "check_line": 52,
+      "check_col": 75,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 2,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    },
+    {
+      "file": "moniteur_securite.ads",
+      "line": 37,
+      "col": 13,
+      "rule": "VC_POSTCONDITION",
+      "severity": "info",
+      "entity": 1,
+      "check_tree": [
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "Trivial": {
+              "result": "Valid",
+              "steps": 2,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "Trivial": {
+              "result": "Valid",
+              "steps": 2,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        },
+        {
+          "proof_attempts": {
+            "CVC5": {
+              "result": "Valid",
+              "steps": 1,
+              "time": 0
+            }
+          },
+          "transformations": {
+          }
+        }
+      ],
+      "check_file": "moniteur_securite.ads",
+      "check_line": 37,
+      "check_col": 13,
+      "how_proved": "prover",
+      "stats": {
+        "CVC5": {
+          "count": 10,
+          "max_steps": 1,
+          "max_time": 0.00000000000000E+00
+        },
+        "Trivial": {
+          "count": 2,
+          "max_steps": 2,
+          "max_time": 0.00000000000000E+00
+        }
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "assumptions": [
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 2
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 5
+        },
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 6
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 5
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 6
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 5
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 6
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_POST",
+        "arg": 1
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 5
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 6
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_EFFECTS",
+        "arg": 1
+      }
+    },
+    {
+      "assumptions": [
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 5
+        },
+        {
+          "predicate": "CLAIM_POST",
+          "arg": 6
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 5
+        },
+        {
+          "predicate": "CLAIM_EFFECTS",
+          "arg": 6
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 3
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 4
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 5
+        },
+        {
+          "predicate": "CLAIM_AORTE",
+          "arg": 6
+        }
+      ],
+      "claim": {
+        "predicate": "CLAIM_AORTE",
+        "arg": 1
+      }
+    }
+  ],
+  "timings": {
+    "global": {
+      "init_why_sections": 7.15999980457127E-04,
+      "globals (advanced)": 1.53779995162040E-03,
+      "flow analysis": 8.56850016862154E-03,
+      "marking": 1.87899998854846E-03,
+      "translation of standard": 3.38839995674789E-03,
+      "properties (advanced)": 8.26999967102893E-05,
+      "globals (basic)": 1.24120002146810E-03
+    },
+    " 1": {
+      "gnat2why.vc_generation": 1.20518999174237E-02,
+      "gnatwhy3.run_vcs": 0.00000000000000E+00,
+      "gnatwhy3.register_vcs": 0.00000000000000E+00,
+      "gnatwhy3.schedule_vcs": 0.00000000000000E+00,
+      "gnatwhy3.save_session": 1.56250000000000E-02,
+      "gnatwhy3.init": 5.15625000000000E-01
+    }
+  },
+  "entities": {
+    " 1": {
+      "name": "Moniteur_Securite.Traiter_Requete",
+      "sloc": [
+        {
+          "file": "moniteur_securite.ads",
+          "line": 21
+        }
+      ]
+    },
+    " 2": {
+      "name": "Moniteur_Securite",
+      "sloc": [
+        {
+          "file": "moniteur_securite.ads",
+          "line": 13
+        }
+      ]
+    },
+    " 3": {
+      "name": "Journal_Audit.Enregistrer_Decision",
+      "sloc": [
+        {
+          "file": "journal_audit.ads",
+          "line": 61
+        }
+      ]
+    },
+    " 4": {
+      "name": "Limite_Debit.Verifier_Et_Compter",
+      "sloc": [
+        {
+          "file": "limite_debit.ads",
+          "line": 30
+        }
+      ]
+    },
+    " 5": {
+      "name": "Politique_Acces.Est_Autorise",
+      "sloc": [
+        {
+          "file": "politique_acces.ads",
+          "line": 51
+        }
+      ]
+    },
+    " 6": {
+      "name": "Validation.Validate_Input",
+      "sloc": [
+        {
+          "file": "validation.ads",
+          "line": 8
+        }
+      ]
+    }
+  }
+}

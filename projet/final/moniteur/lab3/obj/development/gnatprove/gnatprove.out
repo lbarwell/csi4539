@@ -1,0 +1,63 @@
+Summary of SPARK analysis
+=========================
+
+---------------------------------------------------------------------------------------------------
+SPARK Analysis results        Total        Flow                      Provers   Justified   Unproved
+---------------------------------------------------------------------------------------------------
+Data Dependencies                17          17                            .           .          .
+Flow Dependencies                 1           1                            .           .          .
+Initialization                   20          20                            .           .          .
+Non-Aliasing                      .           .                            .           .          .
+Run-time Checks                  10           .                    10 (CVC5)           .          .
+Assertions                        4           .    4 (CVC5 75%, Trivial 25%)           .          .
+Functional Contracts             19           .    19 (CVC5 91%, Trivial 9%)           .          .
+LSP Verification                  .           .                            .           .          .
+Termination                      13          13                            .           .          .
+Concurrency                       .           .                            .           .          .
+---------------------------------------------------------------------------------------------------
+Total                            84    51 (61%)                     33 (39%)           .          .
+
+
+max steps used for successful proof: 2
+
+Analyzed 10 units
+in unit composant_m6, 10 subprograms and packages out of 10 analyzed
+  Composant_M6 at composant_m6.ads:14 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Composant_M6.Contexte_Moniteur at composant_m6.ads:72 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Composant_M6.Debordement_Audit at composant_m6.ads:39 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Composant_M6.Est_Initialise at composant_m6.ads:32 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Composant_M6.Horodatage_Valide at composant_m6.ads:63 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Composant_M6.Initialiser at composant_m6.ads:26 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (3 checks)
+  Composant_M6.Peut_Journaliser at composant_m6.ads:59 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Composant_M6.Politique_Raffinee_1er_Dec at composant_m6.adb:8 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Composant_M6.Taille_Audit at composant_m6.ads:35 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Composant_M6.Traiter at composant_m6.ads:44 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (5 checks)
+in unit journal_audit, 4 subprograms and packages out of 4 analyzed
+  Journal_Audit at journal_audit.ads:6 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Journal_Audit.Depiler at journal_audit.ads:85 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
+  Journal_Audit.Enregistrer_Decision at journal_audit.ads:61 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (6 checks)
+  Journal_Audit.Initialiser at journal_audit.ads:49 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+in unit lab3, 0 subprograms and packages out of 0 analyzed
+in unit lab3_config, 0 subprograms and packages out of 0 analyzed
+in unit limite_debit, 3 subprograms and packages out of 3 analyzed
+  Limite_Debit at limite_debit.ads:4 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Limite_Debit.Initialiser at limite_debit.ads:21 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Limite_Debit.Verifier_Et_Compter at limite_debit.ads:30 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
+in unit moniteur_securite, 2 subprograms and packages out of 2 analyzed
+  Moniteur_Securite at moniteur_securite.ads:13 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Moniteur_Securite.Traiter_Requete at moniteur_securite.ads:21 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (5 checks)
+in unit politique_acces, 4 subprograms and packages out of 4 analyzed
+  Politique_Acces at politique_acces.ads:4 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Politique_Acces.Dans_Liste_Blanche at politique_acces.ads:31 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Politique_Acces.Est_Autorise at politique_acces.ads:51 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Politique_Acces.Role_Autorise_Action at politique_acces.ads:39 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+in unit test_deux_instances, 0 subprograms and packages out of 0 analyzed
+in unit validateur_entree, 3 subprograms and packages out of 3 analyzed
+  Validateur_Entree at validateur_entree.ads:4 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Validateur_Entree.Caractere_Autorise at validateur_entree.ads:21 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Validateur_Entree.Requete_Valide at validateur_entree.ads:27 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (3 checks)
+in unit validation, 3 subprograms and packages out of 4 analyzed
+  Validation at validation.ads:3 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Validation.Raw_Hardware_Check at validation.ads:18 skipped; body is SPARK_Mode => Off
+  Validation.Validate_Buffer at validation.ads:13 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (3 checks)
+  Validation.Validate_Input at validation.ads:8 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)

@@ -1,0 +1,105 @@
+V "GNAT Lib v14"
+A -x
+A ada
+A -gnatA
+A -Og
+A -ffunction-sections
+A -fdata-sections
+A -g
+A -g
+A -gnatwa
+A -gnatw.X
+A -gnatVa
+A -gnaty3
+A -gnatya
+A -gnatyA
+A -gnatyB
+A -gnatyb
+A -gnatyc
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyI
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyn
+A -gnatyO
+A -gnatyp
+A -gnatyr
+A -gnatyS
+A -gnatyt
+A -gnatyu
+A -gnatyx
+A -gnatW8
+A -gnatc
+P GP
+
+RN
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U politique_acces%b	politique_acces.adb	abf79ea0 OO PK
+
+U politique_acces%s	politique_acces.ads	06f79e07 OO PK
+
+D politique_acces.ads	20261209193150 06f79e07 politique_acces%s
+D politique_acces.adb	20261209193400 ad0000a7 politique_acces%b
+D system.ads		20240507065138 e4f8b086 system%s
+G a Z
+X 1 politique_acces.ads
+4K9*Politique_Acces 58l5 58e20 2|4b14 18l5 18t20
+6E9*Role_Utilisateur 10e22 25r18 40r13
+7n7*Role_Inconnu{6E9}
+8n7*Role_Invite{6E9} 43r12
+9n7*Role_Auditeur{6E9} 44r20
+10n7*Role_Operateur{6E9} 46r20
+12E9*Commande_Type 16e30 26r18 32r13 41r13
+13n7*Cmd_Inconnue{12E9}
+14n7*Cmd_Lire_Etat{12E9} 34r14 43r39 44r50
+15n7*Cmd_Lire_Journaux{12E9} 35r22 44r66
+16n7*Cmd_Redemarrer_Service{12E9} 36r22
+18E9*Option_Type 22e20 27r18 33r13 42r13
+19n7*Opt_Aucune{18E9} 34r44
+20n7*Opt_Lecture_Seule{18E9} 34r57 35r56 43r68
+21n7*Opt_Verbeux{18E9} 35r76
+22n7*Opt_Securise{18E9} 36r60
+24R9*Requete_Controle 28e14 51r33 2|6r33
+25e7*Role{6E9} 56r52 2|10r45
+26e7*Commande{12E9} 55r41 56r62 2|9r34 10r55
+27e7*Option{18E9} 55r55 56r76 2|9r48 10r69
+31V13*Dans_Liste_Blanche{boolean} 32>7 33>7 45s25 46s44 55s17 2|9s10
+32e7 Cmd{12E9} 34r8 35r16 36r16
+33e7 Opt{18E9} 34r37 35r49 36r54
+39V13*Role_Autorise_Action{boolean} 40>7 41>7 42>7 56s26 2|10s19
+40e7 R{6E9} 43r8 44r16 46r16
+41e7 Cmd{12E9} 43r33 44r43 45r45 46r64
+42e7 Opt{18E9} 43r62 45r50 46r69
+51V13*Est_Autorise{boolean} 51>27 54r17 2|6b13 16l8 16t20
+51r27 Req{24R9} 55r37 55r51 56r48 56r58 56r72 2|6b27 9r30 9r44 10r41 10r51
+. 10r65
+X 2 politique_acces.adb
+7b7 Decision{boolean} 12m10 15r14
+
+QQ SPARKVERSION 0.0w
+GG EK_DIRECT_CALLS politique_acces__dans_liste_blanche 0
+GG EK_PROOF_DEPENDENCIES politique_acces__dans_liste_blanche 0
+GG EK_GLOBALS politique_acces__dans_liste_blanche local FALSE E_FUNCTION FALSE ORIGIN_FLOW 1 politique_acces proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 TRUE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS politique_acces__role_autorise_action 1 politique_acces__dans_liste_blanche
+GG EK_PROOF_DEPENDENCIES politique_acces__role_autorise_action 0
+GG EK_GLOBALS politique_acces__role_autorise_action local FALSE E_FUNCTION FALSE ORIGIN_FLOW 1 politique_acces proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 TRUE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS politique_acces__est_autorise 2 politique_acces__dans_liste_blanche politique_acces__role_autorise_action
+GG EK_PROOF_DEPENDENCIES politique_acces__est_autorise 0
+GG EK_GLOBALS politique_acces__est_autorise local FALSE E_FUNCTION FALSE ORIGIN_FLOW 1 politique_acces proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 TRUE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS politique_acces 0
+GG EK_PROOF_DEPENDENCIES politique_acces 0
+GG EK_GLOBALS politique_acces local FALSE E_PACKAGE TRUE ORIGIN_FLOW 0 proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 initializes 0 refined_initializes 0 calls_proof 0 calls 0 calls_conditional 0 local_packages 0 local_var 0 TRUE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_FLOW_SCOPE politique_acces__est_autorise FALSE FALSE FALSE FALSE TRUE politique_acces VISIBLE_PART
+GG EK_FLOW_SCOPE politique_acces__role_autorise_action FALSE FALSE FALSE FALSE TRUE politique_acces VISIBLE_PART
+GG EK_FLOW_SCOPE politique_acces__dans_liste_blanche FALSE FALSE FALSE FALSE TRUE politique_acces VISIBLE_PART
+GG EK_FLOW_SCOPE politique_acces TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_END_MARKER

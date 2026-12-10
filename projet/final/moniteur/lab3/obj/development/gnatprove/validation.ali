@@ -1,0 +1,86 @@
+V "GNAT Lib v14"
+A -x
+A ada
+A -gnatA
+A -Og
+A -ffunction-sections
+A -fdata-sections
+A -g
+A -g
+A -gnatwa
+A -gnatw.X
+A -gnatVa
+A -gnaty3
+A -gnatya
+A -gnatyA
+A -gnatyB
+A -gnatyb
+A -gnatyc
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyI
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyn
+A -gnatyO
+A -gnatyp
+A -gnatyr
+A -gnatyS
+A -gnatyt
+A -gnatyu
+A -gnatyx
+A -gnatW8
+A -gnatc
+P GP
+
+RN
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U validation%b		validation.adb		37503c69 OO PK
+
+U validation%s		validation.ads		b4c90d24 OO PK
+
+D system.ads		20240507065138 e4f8b086 system%s
+D validation.ads	20261209192932 b4c90d24 validation%s
+D validation.adb	20261209192948 8399314d validation%b
+G a Z
+X 2 validation.ads
+3K9*Validation 24l5 24e15 3|1b14 25l5 25t15
+6N4*Max_Buffer_Size 3|11r52 16r55
+8V13*Validate_Input{boolean} 8>29 10r23 11r23 3|4b13 7l8 7t22 22s14
+8i29 Value{integer} 10r48 11r50 3|4b29 6r14 6r53
+13V13*Validate_Buffer{boolean} 13>30 3|9b13 23l8 23t23
+13a30 Buffer{string} 15r18 15r34 15r54 3|9b30 11r10 11r36 15r16 16r33 17r28
+. 22r30
+18V13 Raw_Hardware_Check{integer} 18>33 20r23 22b<c,raw_hardware_check>22
+. 3|6s33
+18i33 V{integer} 20r52
+X 3 validation.adb
+15e11 C=15:16{character}
+
+QQ SPARKVERSION 0.0w
+GG EK_DIRECT_CALLS validation__validate_input 1 validation__raw_hardware_check
+GG EK_PROOF_DEPENDENCIES validation__validate_input 0
+GG EK_GLOBALS validation__validate_input local FALSE E_FUNCTION FALSE ORIGIN_FLOW 1 validation proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 TRUE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS validation__validate_buffer 1 validation__validate_input
+GG EK_PROOF_DEPENDENCIES validation__validate_buffer 0
+GG EK_GLOBALS validation__validate_buffer local FALSE E_FUNCTION FALSE ORIGIN_FLOW 1 validation proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 TRUE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS validation__raw_hardware_check 0
+GG EK_PROOF_DEPENDENCIES validation__raw_hardware_check 0
+GG EK_GLOBALS validation__raw_hardware_check local FALSE E_FUNCTION FALSE ORIGIN_FLOW 1 validation proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 TRUE FALSE TRUE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS validation 0
+GG EK_PROOF_DEPENDENCIES validation 0
+GG EK_GLOBALS validation local FALSE E_PACKAGE TRUE ORIGIN_FLOW 0 proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 initializes 0 refined_initializes 0 calls_proof 0 calls 0 calls_conditional 0 local_packages 0 local_var 0 TRUE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_FLOW_SCOPE validation__validate_buffer FALSE FALSE FALSE FALSE TRUE validation VISIBLE_PART
+GG EK_FLOW_SCOPE validation TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_FLOW_SCOPE validation__validate_input FALSE FALSE FALSE FALSE TRUE validation VISIBLE_PART
+GG EK_FLOW_SCOPE validation__raw_hardware_check FALSE FALSE FALSE FALSE TRUE validation PRIVATE_PART
+GG EK_END_MARKER
